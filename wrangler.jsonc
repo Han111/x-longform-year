@@ -1,0 +1,17 @@
+{
+  // Cloudflare Workers 静态资源站点配置 / Cloudflare Workers Static Assets site configuration
+  "name": "x-longform-year",
+  // 兼容性日期 / Compatibility date
+  "compatibility_date": "2026-12-15",
+  // 启用生产环境日志与链路追踪 / Enable production logs and traces
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  // 静态资源目录（无 Worker 脚本，纯静态托管）/ Static assets directory (assets-only, no Worker script)
+  "assets": {
+    "directory": "."
+  }
+}

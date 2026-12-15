@@ -1,0 +1,21 @@
+# 部署到 Cloudflare Workers Static Assets 时忽略非前端文件
+# Ignore non-frontend files when deploying to Cloudflare Workers Static Assets
+
+.git
+.github
+.wrangler
+.antigravity
+.DS_Store
+.nojekyll
+.assetsignore
+.gitignore
+wrangler.jsonc
+
+# 构建脚本与文档 / Build scripts and documentation
+build_data.py
+README.md
+DATA_README.md
+summary.md
+
+# 原始 JSON 数据（前端仅加载 data/articles.js）/ Raw JSON data (frontend only loads data/articles.js)
+data/articles.json
