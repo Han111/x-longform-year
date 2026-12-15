@@ -90,15 +90,16 @@ button { font: inherit; color: inherit; }
 .brand { display: flex; align-items: center; gap: 11px; flex: none; }
 .brand-mark {
   width: 34px; height: 34px; border-radius: 9px;
-  display: grid; place-items: center;
+  display: inline-flex; align-items: center; justify-content: center;
   background: var(--accent); color: #fff;
-  font-family: var(--serif); font-weight: 700; font-size: 18px;
+  font-family: var(--serif); font-weight: 700; font-size: 18px; line-height: 1;
   box-shadow: inset 0 0 0 1px rgba(255,255,255,.12);
 }
 :root[data-theme="dark"] .brand-mark { color: #1a1411; }
-.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-.brand-title { font-family: var(--serif); font-weight: 700; font-size: 17px; letter-spacing: .02em; }
-.brand-sub { font-size: 11.5px; color: var(--text-3); letter-spacing: .12em; margin-top: 2px; }
+/* 品牌标题区：单行时与左侧徽标严格垂直居中 / Brand text block: vertically centered with mark when single-line */
+.brand-text { display: flex; flex-direction: column; justify-content: center; min-height: 34px; line-height: 1.2; }
+.brand-title { display: inline-flex; align-items: center; font-family: var(--serif); font-weight: 700; font-size: 17px; line-height: 1; letter-spacing: .02em; }
+.brand-sub { font-size: 11.5px; color: var(--text-3); letter-spacing: .12em; margin-top: 3px; }
 
 .topbar-search { position: relative; flex: 1; max-width: 520px; margin-left: auto; }
 .topbar-search input, .mobile-search input {
@@ -130,6 +131,15 @@ button { font: inherit; color: inherit; }
 }
 .icon-btn:hover { background: var(--bg-soft); color: var(--text); }
 .lang-btn { width: auto; min-width: 38px; padding: 0 10px; font-size: 13.5px; font-weight: 600; letter-spacing: .02em; }
+/* 顶栏随机一篇按钮 / Topbar random article button */
+.random-btn {
+  width: auto; padding: 0 12px; gap: 6px; display: inline-flex; align-items: center; justify-content: center;
+  border-color: var(--border-strong); background: var(--surface); color: var(--text-2);
+  font-size: 13.5px; font-weight: 500; white-space: nowrap;
+  transition: border-color .15s, background .15s, color .15s;
+}
+.random-btn:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); }
+.random-btn svg { flex: none; }
 .ico-sun { display: none; }
 :root[data-theme="dark"] .ico-sun { display: block; }
 :root[data-theme="dark"] .ico-moon { display: none; }
@@ -453,6 +463,8 @@ mark { background: var(--mark); color: var(--mark-text); border-radius: 3px; pad
 }
 @media (max-width: 600px) {
   .brand-sub { display: none; }
+  .random-btn { width: 38px; padding: 0; }
+  .random-btn .random-label { display: none; }
   .hero { margin-bottom: 18px; }
   .hero-desc { font-size: 14.5px; }
   .card { padding: 18px 18px 16px; }

@@ -189,6 +189,7 @@
       toc: function (n) { return '本文目录（' + n + ' 节）'; },
       pagerAria: '上一篇 / 下一篇', prev: '← 上一篇', next: '下一篇 →',
       readerEnd: '原文发布于 X · ',
+      random: '随机一篇', randomAria: '随机阅读一篇文章',
       loadingIndex: '正在加载文章索引…', loadingBody: '正在加载正文…',
       loadFailedTitle: '数据加载失败', loadFailedDesc: '无法读取文章索引，请检查网络后重试。',
       fileProtocolHint: '当前通过 file:// 直接打开，浏览器限制了 JSON 读取。请通过线上网址访问，或在目录运行 python3 -m http.server 后打开。',
@@ -231,6 +232,7 @@
       toc: function (n) { return 'Contents (' + n + ' sections)'; },
       pagerAria: 'Previous / next article', prev: '← Previous', next: 'Next →',
       readerEnd: 'Originally posted on X · ',
+      random: 'Random', randomAria: 'Read a random article',
       loadingIndex: 'Loading article index…', loadingBody: 'Loading article body…',
       loadFailedTitle: 'Failed to load data', loadFailedDesc: 'Could not fetch the article index. Please check your connection and try again.',
       fileProtocolHint: 'Opened via file:// — browsers block local JSON fetches. Please open via the hosted URL or run python3 -m http.server locally.',
@@ -657,7 +659,7 @@
     var initial = (a.author_name || a.author_handle || '?').trim().charAt(0).toUpperCase();
     h += '<div class="byline"><div class="avatar" aria-hidden="true">' + esc(initial) + '</div><div class="byline-text"><div class="byline-name"><a href="https://x.com/' + encodeURIComponent(a.author_handle || '') + '" target="_blank" rel="noopener noreferrer">' + esc(a.author_name) + '</a>' + (sameHandle(a) ? '' : '<span class="handle">@' + esc(a.author_handle) + '</span>') + '</div>';
     h += '<div class="byline-sub"><span>' + esc(a._date + (a._time ? ' ' + a._time : '')) + '（UTC+8）</span><span id="bylineChars">' + t('chars')(a._chars.toLocaleString(UI_LANG === 'en' ? 'en-US' : 'zh-CN')) + '</span><span id="bylineMins">' + t('minRead')(a._minutes || 1) + '</span></div></div></div>';
-    h += '<div class="reader-actions"><a class="btn btn-primary" href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + XLOGO + t('viewOnX') + '</a><button class="btn" id="copyLink">' + t('copyLink') + '</button></div>';
+    h += '<div class="reader-actions"><a class="btn btn-primary" href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + XLOGO + t('viewOnX') + '</a><button class="btn" id="copyLink">' + t('copyLink') + '</button><button class="btn" id="randomInReader">' + esc(t('random')) + '</button></div>';
     h += '<div class="metrics-bar">' +
       metric('like', t('likes'), m.like_count) + metric('repost', t('reposts'), m.repost_count) + metric('reply', t('replies'), m.reply_count) +
       metric('quote', t('quotes'), m.quote_count) + metric('bookmark', t('bookmarks'), m.bookmark_count) + metric('view', t('views'), m.impression_count) + '</div>';
@@ -769,6 +771,8 @@
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { fallbackCopy(url); done(); });
       else { fallbackCopy(url); done(); }
     });
+    var rr = $('#randomInReader');
+    if (rr) rr.addEventListener('click', goRandom);
     document.title = titleOf(a) + ' · ' + siteTitle();
   }
 
@@ -865,6 +869,35 @@
     }
   });
 
+  // 随机阅读一篇文章：优先在当前筛选范围内抽选，避开当前篇与近期已抽篇目
+  // Pick a random article: prefer current filtered scope and avoid current/recent picks
+  var RECENT_RANDOM = [];
+  function goRandom() {
+    if (!DATA_READY || !ARTICLES.length) return;
+    var curId = state.view === 'article' ? String(state.id) : '';
+    var scoped = filterList(state);
+    var useAll = !scoped.length || (scoped.length === 1 && String(scoped[0].id) === curId);
+    var pool = useAll ? ARTICLES : scoped;
+    var candidates = pool.filter(function (a) {
+      var id = String(a.id);
+      return id !== curId && RECENT_RANDOM.indexOf(id) < 0;
+    });
+    if (!candidates.length) {
+      RECENT_RANDOM = [];
+      candidates = pool.filter(function (a) { return String(a.id) !== curId; });
+    }
+    if (!candidates.length) candidates = pool;
+    var pick = candidates[Math.floor(Math.random() * candidates.length)];
+    if (!pick) return;
+    RECENT_RANDOM.push(String(pick.id));
+    var maxKeep = Math.min(20, Math.max(1, pool.length - 1));
+    if (RECENT_RANDOM.length > maxKeep) RECENT_RANDOM.shift();
+    if (useAll) go('article', { id: pick.id, cat: '', year: '', q: '' }, false);
+    else go('article', { id: pick.id }, false);
+  }
+  var randomBtn = $('#randomBtn');
+  if (randomBtn) randomBtn.addEventListener('click', goRandom);
+
   function applyBrand() {
     var title = siteTitle(), sub = '';
     if (UI_LANG !== 'en') {
@@ -879,6 +912,13 @@
     document.documentElement.setAttribute('lang', UI_LANG === 'en' ? 'en' : 'zh-CN');
     var lb = $('#langBtn');
     if (lb) { lb.textContent = t('langBtn'); lb.setAttribute('aria-label', t('langAria')); lb.setAttribute('title', t('langAria')); }
+    var rb = $('#randomBtn');
+    if (rb) {
+      rb.setAttribute('aria-label', t('randomAria'));
+      rb.setAttribute('title', t('randomAria'));
+      var rl = rb.querySelector('.random-label');
+      if (rl) rl.textContent = t('random');
+    }
     $('#menuBtn').setAttribute('aria-label', t('menuAria'));
     $('.brand').setAttribute('aria-label', t('homeAria'));
     ['#searchInput', '#searchInputM'].forEach(function (sel) {
