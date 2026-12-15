@@ -22,7 +22,7 @@
       _engagement: num(m.like_count) + num(m.repost_count) + num(m.reply_count) + num(m.quote_count) + num(m.bookmark_count),
       _chars: (a.content_zh || '').replace(/\s/g, '').length,
       _translated: !!(a.content_original && String(a.content_original).trim()) && !!a.lang && a.lang !== 'zh',
-      _search: [a.title, a.author_name, a.author_handle ? '@' + a.author_handle : '', a.category, a.summary_zh, a.content_zh, a.content_original]
+      _search: [a.title, a.author_name, a.author_handle ? '@' + a.author_handle : '', a.category, a.summary_zh, a.title_en, a.summary_en, a.content_zh, a.content_original]
         .map(function (s) { return s || ''; }).join('\n').toLowerCase()
     });
   });
@@ -54,15 +54,126 @@
   }
   function fmtNum(v) {
     if (v == null || typeof v !== 'number') return '—';
+    if (UI_LANG === 'en') {
+      if (v >= 1000000) return (v / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
+      if (v >= 1000) return (v / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
+      return String(v);
+    }
     if (v >= 100000000) return (v / 100000000).toFixed(1).replace(/\.0$/, '') + ' 亿';
     if (v >= 10000) return (v / 10000).toFixed(1).replace(/\.0$/, '') + ' 万';
     return String(v);
   }
   function catClass(c) { return 'c' + (CAT_INDEX[c] || 0); }
   function langName(l) {
+    if (UI_LANG === 'en') return { en: 'English', ja: 'Japanese', ko: 'Korean', fr: 'French', de: 'German', es: 'Spanish', ru: 'Russian', zh: 'Chinese' }[l] || (l || 'another language');
     return { en: '英文', ja: '日文', ko: '韩文', fr: '法文', de: '德文', es: '西班牙文', ru: '俄文', zh: '中文' }[l] || (l ? l : '外文');
   }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* ---------- UI 语言（中 / EN） ---------- */
+  var UI_LANG = store('xlf-ui-lang') === 'en' ? 'en' : 'zh';
+  var CAT_EN = {
+    'AI 模型与产品': 'AI Models & Products',
+    'AI 工具、Agent 与工作流': 'AI Tools, Agents & Workflows',
+    'AI 视频与内容创作': 'AI Video & Content Creation',
+    '竖屏短剧与漫剧': 'Vertical Short Drama & Manju',
+    '写作与公众号': 'Writing & Newsletters',
+    'Vibe Coding 与视觉设计': 'Vibe Coding & Visual Design',
+    '独立开发与一人公司': 'Indie Dev & One-Person Companies',
+    '行业动态与观点': 'Industry News & Views'
+  };
+  var STR = {
+    zh: {
+      siteTitle: null, allArticles: '全部文章', categories: '分类', year: '年份', all: '全部',
+      searchPh: '搜索标题、作者、总结、全文…', searchAria: '搜索文章', clearSearch: '清除搜索',
+      menuAria: '打开分类菜单', homeAria: '回到首页', searchBtnAria: '搜索', sidebarAria: '分类导航',
+      toTopAria: '回到顶部', themeToDark: '切换深色模式', themeToLight: '切换浅色模式', themeTitle: '切换浅色 / 深色',
+      langBtn: 'EN', langAria: '切换为英文界面',
+      readFull: '阅读全文 →', likes: '点赞', reposts: '转发', replies: '回复', quotes: '引用', bookmarks: '收藏', views: '浏览',
+      translatedFrom: function (l) { return '译自' + l; },
+      snippetFull: '全文命中：', snippetOrig: '原文命中：',
+      sortAria: '排序', viewAria: '视图', gridView: '卡片视图', listView: '列表视图',
+      yearFilterAria: '按年份筛选', unknownYear: '未知',
+      searchTitle: function (q) { return '搜索「' + q + '」'; },
+      containing: function (q) { return '含「' + q + '」'; },
+      yearSuffix: function (y) { return y + ' 年'; },
+      total: function (n) { return '共 <b>' + n + '</b> 篇'; },
+      clearFilters: '清除筛选',
+      emptyTitle: '没有找到符合条件的文章', emptyDesc: '换个关键词，或者清除分类、年份筛选试试。', viewAll: '查看全部文章',
+      sideNote: function (year, q) { return '篇数为当前' + (year ? '年份' : '') + (year && q ? '与' : '') + (q ? '搜索' : '') + '筛选后的数量'; },
+      timeRange: '时间范围：', compiledAt: '数据整理于 ',
+      footCounts: function (n, c, tr) { return '共 ' + n + ' 篇 · ' + c + ' 个分类' + (tr ? ' · ' + tr + ' 篇为外文译文' : ''); },
+      heroDesc: function (n, c, tr) { return '共 ' + n + ' 篇长文，分为 ' + c + ' 类。每篇附中文总结与全文' + (tr ? '，' + tr + ' 篇外文文章附中文译文和原文' : '') + '。'; },
+      heroRange: function (r) { return '时间范围 · ' + r; },
+      notFoundTitle: '没有找到这篇文章', notFoundDesc: '链接可能有误，或这篇文章不在当前数据中。', backToList: '返回列表',
+      notFoundDoc: '未找到文章',
+      back: '← 返回', backList: '列表',
+      pos: function (i, n) { return '第 ' + i + ' / ' + n + ' 篇'; },
+      chars: function (n) { return '约 ' + n + ' 字'; },
+      charsPlain: function (n) { return n + ' 字'; },
+      minRead: function (n) { return '阅读约 ' + n + ' 分钟'; },
+      viewOnX: ' 在 X 查看原文', copyLink: '复制本页链接', copied: '已复制',
+      summaryLabel: '中文总结', fullText: '全文', zhTranslation: '中文译文',
+      origLabel: function (l) { return l + '原文'; },
+      segAria: '切换译文与原文',
+      noteOrig: function (l) { return '以下为' + l + '原文。'; },
+      noteTrans: function (l) { return '本文译自' + l + '，可切换查看原文。'; },
+      noteIncomplete: '注：数据中标记此篇未取得完整正文。',
+      toc: function (n) { return '本文目录（' + n + ' 节）'; },
+      pagerAria: '上一篇 / 下一篇', prev: '← 上一篇', next: '下一篇 →',
+      readerEnd: '原文发布于 X · '
+    },
+    en: {
+      siteTitle: 'X Long-Form Picks', allArticles: 'All articles', categories: 'Categories', year: 'Year', all: 'All',
+      searchPh: 'Search titles, authors, summaries, full text…', searchAria: 'Search articles', clearSearch: 'Clear search',
+      menuAria: 'Open category menu', homeAria: 'Back to home', searchBtnAria: 'Search', sidebarAria: 'Category navigation',
+      toTopAria: 'Back to top', themeToDark: 'Switch to dark mode', themeToLight: 'Switch to light mode', themeTitle: 'Toggle light / dark',
+      langBtn: '中', langAria: '切换为中文界面',
+      readFull: 'Read full text →', likes: 'Likes', reposts: 'Reposts', replies: 'Replies', quotes: 'Quotes', bookmarks: 'Bookmarks', views: 'Views',
+      translatedFrom: function (l) { return 'Translated from ' + l; },
+      snippetFull: 'Match in full text: ', snippetOrig: 'Match in original: ',
+      sortAria: 'Sort', viewAria: 'View', gridView: 'Card view', listView: 'List view',
+      yearFilterAria: 'Filter by year', unknownYear: 'Unknown',
+      searchTitle: function (q) { return 'Search “' + q + '”'; },
+      containing: function (q) { return 'containing “' + q + '”'; },
+      yearSuffix: function (y) { return y; },
+      total: function (n) { return '<b>' + n + '</b> ' + (n === 1 ? 'article' : 'articles'); },
+      clearFilters: 'Clear filters',
+      emptyTitle: 'No articles match', emptyDesc: 'Try different keywords, or clear the category and year filters.', viewAll: 'View all articles',
+      sideNote: function (year, q) { return 'Counts reflect the current ' + (year && q ? 'year and search filters' : year ? 'year filter' : 'search'); },
+      timeRange: 'Time range: ', compiledAt: 'Data compiled ',
+      footCounts: function (n, c, tr) { return n + ' articles · ' + c + ' categories' + (tr ? ' · ' + tr + ' translated' : ''); },
+      heroDesc: function (n, c, tr) { return n + ' long-form posts in ' + c + ' categories, each with a summary and full text' + (tr ? '; ' + tr + ' translated pieces include both the Chinese translation and the original' : '') + '.'; },
+      heroRange: function (r) { return 'Time range · ' + r; },
+      notFoundTitle: 'Article not found', notFoundDesc: 'The link may be wrong, or this article is not in the current data.', backToList: 'Back to list',
+      notFoundDoc: 'Not found',
+      back: '← Back', backList: 'to list',
+      pos: function (i, n) { return 'Article ' + i + ' of ' + n; },
+      chars: function (n) { return '≈ ' + n + ' chars'; },
+      charsPlain: function (n) { return n + ' chars'; },
+      minRead: function (n) { return n + ' min read'; },
+      viewOnX: ' View original on X', copyLink: 'Copy link', copied: 'Copied',
+      summaryLabel: 'Summary', fullText: 'Full text', zhTranslation: 'Chinese translation',
+      origLabel: function (l) { return 'Original (' + l + ')'; },
+      segAria: 'Toggle translation and original',
+      noteOrig: function (l) { return 'The original ' + l + ' text follows.'; },
+      noteTrans: function (l) { return 'Translated from ' + l + ' — switch to view the original.'; },
+      noteIncomplete: 'Note: this piece is marked as not having the complete full text.',
+      toc: function (n) { return 'Contents (' + n + ' sections)'; },
+      pagerAria: 'Previous / next article', prev: '← Previous', next: 'Next →',
+      readerEnd: 'Originally posted on X · '
+    }
+  };
+  function t(k) { return STR[UI_LANG][k]; }
+  function catName(c) { return UI_LANG === 'en' ? (CAT_EN[c] || c) : c; }
+  function siteTitle() { return UI_LANG === 'en' ? STR.en.siteTitle : SITE_TITLE; }
+  function titleOf(a) { return UI_LANG === 'en' && a.title_en ? a.title_en : a.title; }
+  function summaryOf(a) { return UI_LANG === 'en' && a.summary_en ? a.summary_en : a.summary_zh; }
+  function locRange(r) {
+    if (UI_LANG !== 'en' || !r) return r || '';
+    return String(r).replace(/\s*至\s*/, ' – ').replace(/（/g, ' (').replace(/）/g, ')');
+  }
+  function yearLabel(y) { return y === '未知' ? t('unknownYear') : y; }
 
   function terms(q) { return String(q || '').trim().toLowerCase().split(/\s+/).filter(Boolean); }
   function highlight(text, ts) {
@@ -73,8 +184,8 @@
   }
   function snippet(a, ts) {
     if (!ts.length) return '';
-    var inMeta = [a.title, a.author_name, a.author_handle, a.summary_zh].join('\n').toLowerCase();
-    var fields = [['全文', a.content_zh || ''], ['原文', a.content_original || '']];
+    var inMeta = [a.title, a.title_en, a.author_name, a.author_handle, a.summary_zh, a.summary_en].join('\n').toLowerCase();
+    var fields = [[t('snippetFull'), a.content_zh || ''], [t('snippetOrig'), a.content_original || '']];
     for (var f = 0; f < fields.length; f++) {
       var txt = fields[f][1], low = txt.toLowerCase();
       for (var t = 0; t < ts.length; t++) {
@@ -83,7 +194,7 @@
         if (p >= 0) {
           var start = Math.max(0, p - 36), end = Math.min(txt.length, p + ts[t].length + 60);
           var s = (start > 0 ? '…' : '') + txt.slice(start, end).replace(/\s+/g, ' ') + (end < txt.length ? '…' : '');
-          return '<span class="snippet-label">' + fields[f][0] + '命中：</span>' + highlight(s, ts);
+          return '<span class="snippet-label">' + fields[f][0] + '</span>' + highlight(s, ts);
         }
       }
     }
@@ -91,12 +202,13 @@
   }
 
   var SORTS = [
-    { key: 'date_desc', label: '最新' },
-    { key: 'date_asc', label: '最早' },
-    { key: 'likes', label: '点赞最多' },
-    { key: 'engagement', label: '互动最多' },
-    { key: 'bookmarks', label: '收藏最多' }
+    { key: 'date_desc', label: '最新', labelEn: 'Newest' },
+    { key: 'date_asc', label: '最早', labelEn: 'Oldest' },
+    { key: 'likes', label: '点赞最多', labelEn: 'Most liked' },
+    { key: 'engagement', label: '互动最多', labelEn: 'Most engaging' },
+    { key: 'bookmarks', label: '收藏最多', labelEn: 'Most bookmarked' }
   ];
+  function sortLabel(s) { return UI_LANG === 'en' ? s.labelEn : s.label; }
   function sortList(list, sort) {
     var arr = list.slice();
     arr.sort(function (a, b) {
@@ -175,24 +287,22 @@
     var base = filterList({ cat: '', year: state.year, q: state.q });
     var counts = {};
     base.forEach(function (a) { counts[a.category] = (counts[a.category] || 0) + 1; });
-    var html = '<p class="side-label">分类</p><ul class="cat-list">';
+    var html = '<p class="side-label">' + t('categories') + '</p><ul class="cat-list">';
     var allActive = !state.cat;
-    html += '<li class="cat-item c0' + (allActive ? ' active' : '') + '"><a href="' + esc(buildHash('list', Object.assign({}, state, { cat: '' }))) + '"><span class="cat-dot"></span><span class="cat-name">全部文章</span><span class="cat-count">' + base.length + '</span></a></li>';
+    html += '<li class="cat-item c0' + (allActive ? ' active' : '') + '"><a href="' + esc(buildHash('list', Object.assign({}, state, { cat: '' }))) + '"><span class="cat-dot"></span><span class="cat-name">' + t('allArticles') + '</span><span class="cat-count">' + base.length + '</span></a></li>';
     CATS.forEach(function (c) {
       var active = state.cat === c;
-      html += '<li class="cat-item ' + catClass(c) + (active ? ' active' : '') + '"><a href="' + esc(buildHash('list', Object.assign({}, state, { cat: c }))) + '"><span class="cat-dot"></span><span class="cat-name">' + esc(c) + '</span><span class="cat-count">' + (counts[c] || 0) + '</span></a></li>';
+      html += '<li class="cat-item ' + catClass(c) + (active ? ' active' : '') + '"><a href="' + esc(buildHash('list', Object.assign({}, state, { cat: c }))) + '"><span class="cat-dot"></span><span class="cat-name">' + esc(catName(c)) + '</span><span class="cat-count">' + (counts[c] || 0) + '</span></a></li>';
     });
     html += '</ul>';
-    if (state.year || state.q) html += '<p class="side-note">篇数为当前' + (state.year ? '年份' : '') + (state.year && state.q ? '与' : '') + (state.q ? '搜索' : '') + '筛选后的数量</p>';
+    if (state.year || state.q) html += '<p class="side-note">' + t('sideNote')(state.year, state.q) + '</p>';
     $('#catNav').innerHTML = html;
 
     var foot = '';
-    if (TIME_RANGE) foot += '<p>时间范围：' + esc(TIME_RANGE) + '</p>';
-    foot += '<p>共 ' + ARTICLES.length + ' 篇 · ' + CATS.length + ' 个分类';
+    if (TIME_RANGE) foot += '<p>' + t('timeRange') + esc(locRange(TIME_RANGE)) + '</p>';
     var tr = ARTICLES.filter(function (a) { return a._translated; }).length;
-    if (tr) foot += ' · ' + tr + ' 篇为外文译文';
-    foot += '</p>';
-    if (META.generated_at) foot += '<p>数据整理于 ' + esc(META.generated_at) + '</p>';
+    foot += '<p>' + t('footCounts')(ARTICLES.length, CATS.length, tr) + '</p>';
+    if (META.generated_at) foot += '<p>' + t('compiledAt') + esc(locRange(META.generated_at)) + '</p>';
     $('#sideFoot').innerHTML = foot;
   }
 
@@ -201,10 +311,10 @@
     var base = filterList({ cat: state.cat, year: '', q: state.q });
     var cnt = {};
     base.forEach(function (a) { cnt[a._year] = (cnt[a._year] || 0) + 1; });
-    var h = '<div class="years" role="group" aria-label="按年份筛选"><span class="years-label">年份</span>';
-    h += '<button class="year-pill' + (!state.year ? ' on' : '') + '" data-year="">全部 <span>' + base.length + '</span></button>';
+    var h = '<div class="years" role="group" aria-label="' + t('yearFilterAria') + '"><span class="years-label">' + t('year') + '</span>';
+    h += '<button class="year-pill' + (!state.year ? ' on' : '') + '" data-year="">' + t('all') + ' <span>' + base.length + '</span></button>';
     YEARS.forEach(function (y) {
-      h += '<button class="year-pill' + (state.year === y ? ' on' : '') + '" data-year="' + esc(y) + '">' + esc(y) + ' <span>' + (cnt[y] || 0) + '</span></button>';
+      h += '<button class="year-pill' + (state.year === y ? ' on' : '') + '" data-year="' + esc(y) + '">' + esc(yearLabel(y)) + ' <span>' + (cnt[y] || 0) + '</span></button>';
     });
     return h + '</div>';
   }
@@ -213,25 +323,25 @@
     var m = a.metrics || {};
     var href = buildHash('article', Object.assign({}, state, { id: a.id }));
     var h = '<article class="card ' + catClass(a.category) + '">';
-    h += '<div class="card-top"><span class="chip"><span class="cat-dot"></span>' + esc(a.category) + '</span>';
-    if (a._translated) h += '<span class="chip chip-trans">译自' + esc(langName(a.lang)) + '</span>';
+    h += '<div class="card-top"><span class="chip"><span class="cat-dot"></span>' + esc(catName(a.category)) + '</span>';
+    if (a._translated) h += '<span class="chip chip-trans">' + esc(t('translatedFrom')(langName(a.lang))) + '</span>';
     if (a.is_x_article) h += '<span class="chip chip-article">X Article</span>';
     h += '</div>';
-    h += '<h2><a href="' + esc(href) + '">' + highlight(a.title, ts) + '</a></h2>';
+    h += '<h2><a href="' + esc(href) + '">' + highlight(titleOf(a), ts) + '</a></h2>';
     h += '<div class="card-meta"><span class="author">' + highlight(a.author_name, ts) + '</span>' + (handleHTML(a, ts) ? '<span class="handle">' + handleHTML(a, ts) + '</span>' : '') + '<span class="dot-sep">' + esc(a._date) + '</span></div>';
-    h += '<p class="card-summary">' + highlight(a.summary_zh, ts) + '</p>';
+    h += '<p class="card-summary">' + highlight(summaryOf(a), ts) + '</p>';
     var sn = snippet(a, ts);
     if (sn) h += '<p class="card-snippet">' + sn + '</p>';
     h += '<div class="card-foot"><div class="metrics">';
-    h += '<span class="metric" title="点赞">' + ICONS.like + fmtNum(m.like_count) + '</span>';
-    h += '<span class="metric" title="转发">' + ICONS.repost + fmtNum(m.repost_count) + '</span>';
-    h += '<span class="metric" title="收藏">' + ICONS.bookmark + fmtNum(m.bookmark_count) + '</span>';
-    if (m.impression_count != null) h += '<span class="metric hide-sm" title="浏览">' + ICONS.view + fmtNum(m.impression_count) + '</span>';
-    h += '</div><span class="read-link">阅读全文 →</span></div></article>';
+    h += '<span class="metric" title="' + t('likes') + '">' + ICONS.like + fmtNum(m.like_count) + '</span>';
+    h += '<span class="metric" title="' + t('reposts') + '">' + ICONS.repost + fmtNum(m.repost_count) + '</span>';
+    h += '<span class="metric" title="' + t('bookmarks') + '">' + ICONS.bookmark + fmtNum(m.bookmark_count) + '</span>';
+    if (m.impression_count != null) h += '<span class="metric hide-sm" title="' + t('views') + '">' + ICONS.view + fmtNum(m.impression_count) + '</span>';
+    h += '</div><span class="read-link">' + t('readFull') + '</span></div></article>';
     return h;
   }
 
-  function pageTitle() { return SITE_TITLE + (TIME_RANGE ? ' · ' + TIME_RANGE : ''); }
+  function pageTitle() { return siteTitle() + (TIME_RANGE ? ' · ' + locRange(TIME_RANGE) : ''); }
   function norm(x) { return String(x || '').toLowerCase().replace(/[\s_\-.]/g, ''); }
   function sameHandle(a) { return !a.author_handle || norm(a.author_name) === norm(a.author_handle); }
   function handleHTML(a, ts) { return sameHandle(a) ? '' : '@' + highlight(a.author_handle, ts); }
@@ -242,20 +352,20 @@
     var view = store('xlf-view') === 'list' ? 'list' : 'grid';
     var title, kicker, desc = '';
     if (state.q) {
-      title = '搜索「' + state.q + '」';
-      kicker = state.cat ? state.cat : '全部文章';
+      title = t('searchTitle')(state.q);
+      kicker = state.cat ? catName(state.cat) : t('allArticles');
     } else if (state.cat) {
-      title = state.cat;
-      kicker = SITE_TITLE;
+      title = catName(state.cat);
+      kicker = siteTitle();
     } else {
-      title = SITE_TITLE;
-      kicker = TIME_RANGE ? '时间范围 · ' + TIME_RANGE : '';
+      title = siteTitle();
+      kicker = TIME_RANGE ? t('heroRange')(locRange(TIME_RANGE)) : '';
       var tr = ARTICLES.filter(function (a) { return a._translated; }).length;
-      desc = '共 ' + ARTICLES.length + ' 篇长文，分为 ' + CATS.length + ' 类。每篇附中文总结与全文' + (tr ? '，' + tr + ' 篇外文文章附中文译文和原文' : '') + '。';
+      desc = t('heroDesc')(ARTICLES.length, CATS.length, tr);
     }
     var h = '<section class="hero ' + (state.cat ? catClass(state.cat) : 'c0') + '">';
     if (kicker) h += '<p class="hero-kicker">' + (state.cat && !state.q ? '<span class="cat-dot"></span>' : '') + esc(kicker) + '</p>';
-    h += '<h1>' + esc(title) + (state.year ? '<span class="hero-year">' + esc(state.year) + ' 年</span>' : '') + '</h1>';
+    h += '<h1>' + esc(title) + (state.year ? '<span class="hero-year">' + esc(t('yearSuffix')(yearLabel(state.year))) + '</span>' : '') + '</h1>';
     if (desc && !state.year) h += '<p class="hero-desc">' + esc(desc) + '</p>';
     h += '</section>';
 
@@ -263,22 +373,22 @@
 
     h += '<div class="toolbar"><div class="result-info">';
     var parts = [];
-    if (state.cat) parts.push(esc(state.cat));
-    if (state.year) parts.push(esc(state.year) + ' 年');
-    if (state.q) parts.push('含「' + esc(state.q) + '」');
-    h += (parts.length ? parts.join(' · ') + '：' : '') + '共 <b>' + list.length + '</b> 篇';
-    if (state.q || state.year || state.cat) h += ' <button class="link-btn" id="resetFilters">清除筛选</button>';
-    h += '</div><div class="toolbar-right"><div class="sort" role="group" aria-label="排序">';
+    if (state.cat) parts.push(esc(catName(state.cat)));
+    if (state.year) parts.push(esc(t('yearSuffix')(yearLabel(state.year))));
+    if (state.q) parts.push(esc(t('containing')(state.q)));
+    h += (parts.length ? parts.join(' · ') + (UI_LANG === 'en' ? ': ' : '：') : '') + t('total')(list.length);
+    if (state.q || state.year || state.cat) h += ' <button class="link-btn" id="resetFilters">' + t('clearFilters') + '</button>';
+    h += '</div><div class="toolbar-right"><div class="sort" role="group" aria-label="' + t('sortAria') + '">';
     SORTS.forEach(function (s) {
-      h += '<button data-sort="' + s.key + '" aria-pressed="' + (state.sort === s.key) + '">' + s.label + '</button>';
+      h += '<button data-sort="' + s.key + '" aria-pressed="' + (state.sort === s.key) + '">' + sortLabel(s) + '</button>';
     });
-    h += '</div><div class="view-toggle" role="group" aria-label="视图">' +
-      '<button data-view="grid" aria-pressed="' + (view === 'grid') + '" title="卡片视图" aria-label="卡片视图"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>' +
-      '<button data-view="list" aria-pressed="' + (view === 'list') + '" title="列表视图" aria-label="列表视图"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>' +
+    h += '</div><div class="view-toggle" role="group" aria-label="' + t('viewAria') + '">' +
+      '<button data-view="grid" aria-pressed="' + (view === 'grid') + '" title="' + t('gridView') + '" aria-label="' + t('gridView') + '"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>' +
+      '<button data-view="list" aria-pressed="' + (view === 'list') + '" title="' + t('listView') + '" aria-label="' + t('listView') + '"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>' +
       '</div></div></div>';
 
     if (!list.length) {
-      h += '<div class="empty"><h3>没有找到符合条件的文章</h3><p>换个关键词，或者清除分类、年份筛选试试。</p><button class="btn" id="resetFilters2">查看全部文章</button></div>';
+      h += '<div class="empty"><h3>' + t('emptyTitle') + '</h3><p>' + t('emptyDesc') + '</p><button class="btn" id="resetFilters2">' + t('viewAll') + '</button></div>';
     } else {
       h += '<div class="cards' + (view === 'list' ? ' list' : '') + '">' + list.map(function (a) { return cardHTML(a, ts); }).join('') + '</div>';
     }
@@ -297,7 +407,7 @@
       var el = $(sel);
       if (el) el.addEventListener('click', function () { setSearchInputs(''); go('list', { cat: '', year: '', q: '' }, true); });
     });
-    document.title = (state.q ? '搜索「' + state.q + '」 · ' : state.cat ? state.cat + ' · ' : '') + pageTitle();
+    document.title = (state.q ? t('searchTitle')(state.q) + ' · ' : state.cat ? catName(state.cat) + ' · ' : '') + pageTitle();
   }
 
   /* ---------- 正文渲染（只做排版，不改文字） ---------- */
@@ -455,8 +565,8 @@
     var list = sortList(filterList(ctx), state.sort);
     var backHref = buildHash('list', ctx);
     if (!a) {
-      main.innerHTML = '<div class="reader"><div class="empty"><h3>没有找到这篇文章</h3><p>链接可能有误，或这篇文章不在当前数据中。</p><a class="btn" href="' + esc(backHref) + '">返回列表</a></div></div>';
-      document.title = '未找到文章 · ' + pageTitle();
+      main.innerHTML = '<div class="reader"><div class="empty"><h3>' + t('notFoundTitle') + '</h3><p>' + t('notFoundDesc') + '</p><a class="btn" href="' + esc(backHref) + '">' + t('backToList') + '</a></div></div>';
+      document.title = t('notFoundDoc') + ' · ' + pageTitle();
       return;
     }
     var idx = list.findIndex(function (x) { return String(x.id) === String(a.id); });
@@ -466,43 +576,43 @@
     var next = idx < list.length - 1 ? list[idx + 1] : null;
     var m = a.metrics || {};
     var filtered = inCtx && (state.cat || state.year || state.q);
-    var scopeLabel = filtered ? [state.cat, state.year ? state.year + ' 年' : '', state.q ? '搜索「' + state.q + '」' : ''].filter(Boolean).join(' · ') : '';
+    var scopeLabel = filtered ? [state.cat ? catName(state.cat) : '', state.year ? t('yearSuffix')(yearLabel(state.year)) : '', state.q ? t('searchTitle')(state.q) : ''].filter(Boolean).join(' · ') : '';
 
     var h = '<article class="reader ' + catClass(a.category) + '">';
-    h += '<div class="reader-nav-top"><a class="back-link" href="' + esc(backHref) + '">← 返回' + (filtered ? '：' + esc(scopeLabel) : '列表') + '</a><span class="reader-pos">' + (filtered ? esc(scopeLabel) + ' · ' : '') + '第 ' + (idx + 1) + ' / ' + list.length + ' 篇</span></div>';
-    h += '<header class="reader-head"><div class="reader-kicker"><a class="chip ' + catClass(a.category) + '" href="' + esc(buildHash('list', { cat: a.category, year: '', q: '', sort: state.sort })) + '"><span class="cat-dot"></span>' + esc(a.category) + '</a>';
-    if (a._translated) h += '<span class="chip chip-trans">译自' + esc(langName(a.lang)) + '</span>';
+    h += '<div class="reader-nav-top"><a class="back-link" href="' + esc(backHref) + '">' + t('back') + (filtered ? (UI_LANG === 'en' ? ': ' : '：') + esc(scopeLabel) : ' ' + t('backList')) + '</a><span class="reader-pos">' + (filtered ? esc(scopeLabel) + ' · ' : '') + t('pos')(idx + 1, list.length) + '</span></div>';
+    h += '<header class="reader-head"><div class="reader-kicker"><a class="chip ' + catClass(a.category) + '" href="' + esc(buildHash('list', { cat: a.category, year: '', q: '', sort: state.sort })) + '"><span class="cat-dot"></span>' + esc(catName(a.category)) + '</a>';
+    if (a._translated) h += '<span class="chip chip-trans">' + esc(t('translatedFrom')(langName(a.lang))) + '</span>';
     if (a.is_x_article) h += '<span class="chip chip-article">X Article</span>';
     h += '</div>';
-    h += '<h1>' + esc(a.title) + '</h1>';
+    h += '<h1>' + esc(titleOf(a)) + '</h1>';
     var initial = (a.author_name || a.author_handle || '?').trim().charAt(0).toUpperCase();
     h += '<div class="byline"><div class="avatar" aria-hidden="true">' + esc(initial) + '</div><div class="byline-text"><div class="byline-name"><a href="https://x.com/' + encodeURIComponent(a.author_handle || '') + '" target="_blank" rel="noopener noreferrer">' + esc(a.author_name) + '</a>' + (sameHandle(a) ? '' : '<span class="handle">@' + esc(a.author_handle) + '</span>') + '</div>';
-    h += '<div class="byline-sub"><span>' + esc(a._date + (a._time ? ' ' + a._time : '')) + '（UTC+8）</span><span>约 ' + a._chars.toLocaleString('zh-CN') + ' 字</span><span>阅读约 ' + readingMinutes(a.content_zh) + ' 分钟</span></div></div></div>';
-    h += '<div class="reader-actions"><a class="btn btn-primary" href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + XLOGO + ' 在 X 查看原文</a><button class="btn" id="copyLink">复制本页链接</button></div>';
+    h += '<div class="byline-sub"><span>' + esc(a._date + (a._time ? ' ' + a._time : '')) + '（UTC+8）</span><span>' + t('chars')(a._chars.toLocaleString(UI_LANG === 'en' ? 'en-US' : 'zh-CN')) + '</span><span>' + t('minRead')(readingMinutes(a.content_zh)) + '</span></div></div></div>';
+    h += '<div class="reader-actions"><a class="btn btn-primary" href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + XLOGO + t('viewOnX') + '</a><button class="btn" id="copyLink">' + t('copyLink') + '</button></div>';
     h += '<div class="metrics-bar">' +
-      metric('like', '点赞', m.like_count) + metric('repost', '转发', m.repost_count) + metric('reply', '回复', m.reply_count) +
-      metric('quote', '引用', m.quote_count) + metric('bookmark', '收藏', m.bookmark_count) + metric('view', '浏览', m.impression_count) + '</div>';
+      metric('like', t('likes'), m.like_count) + metric('repost', t('reposts'), m.repost_count) + metric('reply', t('replies'), m.reply_count) +
+      metric('quote', t('quotes'), m.quote_count) + metric('bookmark', t('bookmarks'), m.bookmark_count) + metric('view', t('views'), m.impression_count) + '</div>';
     h += '</header>';
 
-    h += '<section class="summary-box"><div class="summary-label">中文总结</div><p>' + esc(a.summary_zh) + '</p></section>';
+    h += '<section class="summary-box"><div class="summary-label">' + (UI_LANG === 'en' && !a.summary_en ? 'Summary (Chinese)' : t('summaryLabel')) + '</div><p>' + esc(summaryOf(a)) + '</p></section>';
 
     var body = renderBody(a.content_zh);
-    h += '<section class="fulltext"><div class="section-title"><h2>' + (a._translated ? '中文译文' : '全文') + '<span class="wc">' + a._chars.toLocaleString('zh-CN') + ' 字</span></h2>';
+    h += '<section class="fulltext"><div class="section-title"><h2><span id="bodyTitle">' + (a._translated ? t('zhTranslation') : t('fullText')) + '</span><span class="wc" id="bodyWc">' + t('charsPlain')(a._chars.toLocaleString(UI_LANG === 'en' ? 'en-US' : 'zh-CN')) + '</span></h2>';
     if (a._translated) {
-      h += '<div class="seg" role="group" aria-label="切换译文与原文"><button data-lang="zh" aria-pressed="' + (!state.showOrig) + '">中文译文</button><button data-lang="orig" aria-pressed="' + (!!state.showOrig) + '">' + esc(langName(a.lang)) + '原文</button></div>';
+      h += '<div class="seg" role="group" aria-label="' + t('segAria') + '"><button data-lang="zh" aria-pressed="' + (!state.showOrig) + '">' + t('zhTranslation') + '</button><button data-lang="orig" aria-pressed="' + (!!state.showOrig) + '">' + esc(t('origLabel')(langName(a.lang))) + '</button></div>';
     }
     h += '</div>';
     if (a._translated) h += '<p class="trans-note" id="transNote"></p>';
     h += '<div id="tocWrap"></div>';
     h += '<div class="article-body" id="articleBody"></div>';
-    if (a.full_text_available === false) h += '<p class="trans-note">注：数据中标记此篇未取得完整正文。</p>';
+    if (a.full_text_available === false) h += '<p class="trans-note">' + t('noteIncomplete') + '</p>';
     h += '</section>';
 
-    h += '<nav class="pager" aria-label="上一篇 / 下一篇">';
-    h += prev ? '<a class="prev" href="' + esc(buildHash('article', Object.assign({}, ctx, { id: prev.id }))) + '"><span class="dir">← 上一篇</span><span class="ttl">' + esc(prev.title) + '</span></a>' : '<span class="pager-empty"></span>';
-    h += next ? '<a class="next" href="' + esc(buildHash('article', Object.assign({}, ctx, { id: next.id }))) + '"><span class="dir">下一篇 →</span><span class="ttl">' + esc(next.title) + '</span></a>' : '<span class="pager-empty"></span>';
+    h += '<nav class="pager" aria-label="' + t('pagerAria') + '">';
+    h += prev ? '<a class="prev" href="' + esc(buildHash('article', Object.assign({}, ctx, { id: prev.id }))) + '"><span class="dir">' + t('prev') + '</span><span class="ttl">' + esc(titleOf(prev)) + '</span></a>' : '<span class="pager-empty"></span>';
+    h += next ? '<a class="next" href="' + esc(buildHash('article', Object.assign({}, ctx, { id: next.id }))) + '"><span class="dir">' + t('next') + '</span><span class="ttl">' + esc(titleOf(next)) + '</span></a>' : '<span class="pager-empty"></span>';
     h += '</nav>';
-    h += '<p class="reader-end">原文发布于 X · <a href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + esc(a.url) + '</a></p>';
+    h += '<p class="reader-end">' + t('readerEnd') + '<a href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + esc(a.url) + '</a></p>';
     h += '</article>';
     main.innerHTML = h;
 
@@ -514,12 +624,15 @@
       el.setAttribute('lang', orig ? (a.lang || 'en') : 'zh-CN');
       el.innerHTML = r.html;
       var tw = $('#tocWrap');
-      tw.innerHTML = r.toc.length >= 3 ? '<details class="toc"><summary>本文目录（' + r.toc.length + ' 节）</summary><ol>' + r.toc.map(function (t) { return '<li class="lv' + t.lvl + '"><a href="#' + t.id + '" data-toc="' + t.id + '">' + esc(t.text) + '</a></li>'; }).join('') + '</ol></details>' : '';
+      tw.innerHTML = r.toc.length >= 3 ? '<details class="toc"><summary>' + t('toc')(r.toc.length) + '</summary><ol>' + r.toc.map(function (t) { return '<li class="lv' + t.lvl + '"><a href="#' + t.id + '" data-toc="' + t.id + '">' + esc(t.text) + '</a></li>'; }).join('') + '</ol></details>' : '';
       tw.querySelectorAll('a[data-toc]').forEach(function (l) {
         l.addEventListener('click', function (e) { e.preventDefault(); var t = document.getElementById(l.dataset.toc); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
       });
       var note = $('#transNote');
-      if (note) note.textContent = orig ? '以下为' + langName(a.lang) + '原文。' : '本文译自' + langName(a.lang) + '，可切换查看原文。';
+      if (note) note.textContent = orig ? t('noteOrig')(langName(a.lang)) : t('noteTrans')(langName(a.lang));
+      var bt = $('#bodyTitle'), bw = $('#bodyWc');
+      if (bt) bt.textContent = orig ? t('origLabel')(langName(a.lang)) : (a._translated ? t('zhTranslation') : t('fullText'));
+      if (bw) bw.textContent = t('charsPlain')(((orig ? a.content_original : a.content_zh) || '').replace(/\s/g, '').length.toLocaleString(UI_LANG === 'en' ? 'en-US' : 'zh-CN'));
       main.querySelectorAll('.seg button').forEach(function (b) { b.setAttribute('aria-pressed', String((b.dataset.lang === 'orig') === !!state.showOrig)); });
     }
     paintBody();
@@ -529,18 +642,21 @@
     var cp = $('#copyLink');
     if (cp) cp.addEventListener('click', function () {
       var url = location.href;
-      var done = function () { cp.textContent = '已复制'; setTimeout(function () { cp.textContent = '复制本页链接'; }, 1600); };
+      var done = function () { cp.textContent = t('copied'); setTimeout(function () { cp.textContent = t('copyLink'); }, 1600); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { fallbackCopy(url); done(); });
       else { fallbackCopy(url); done(); }
     });
-    document.title = a.title + ' · ' + SITE_TITLE;
+    document.title = titleOf(a) + ' · ' + siteTitle();
   }
 
   var prevView = null;
   function render(fromReplace) {
     var r = parseHash();
     if (prevView === 'list' && !fromReplace) listScroll = window.scrollY;
-    if (r.view === 'article' && r.id !== state.id) state.showOrig = false;
+    if (r.view === 'article' && r.id !== state.id) {
+      var na = BY_ID[r.id];
+      state.showOrig = UI_LANG === 'en' && !!na && na.lang === 'en' && !!na._translated;
+    }
     Object.assign(state, r);
     renderSidebar();
     if (state.view === 'article') renderArticle(); else renderList();
@@ -587,7 +703,8 @@
   function applyTheme(t) {
     document.documentElement.setAttribute('data-theme', t);
     store('xlf-theme', t);
-    $('#themeBtn').setAttribute('aria-label', t === 'dark' ? '切换浅色模式' : '切换深色模式');
+    $('#themeBtn').setAttribute('aria-label', t === 'dark' ? STR[UI_LANG].themeToLight : STR[UI_LANG].themeToDark);
+    $('#themeBtn').setAttribute('title', STR[UI_LANG].themeTitle);
   }
   $('#themeBtn').addEventListener('click', function () {
     applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
@@ -624,15 +741,49 @@
     }
   });
 
-  (function brand() {
-    var t = SITE_TITLE, sub = '';
-    var parts = SITE_TITLE.split(/[｜|]/);
-    if (parts.length > 1) { t = parts[0].trim(); sub = parts.slice(1).join(' ').trim(); }
-    $('.brand-title').textContent = t;
+  function applyBrand() {
+    var title = siteTitle(), sub = '';
+    if (UI_LANG !== 'en') {
+      var parts = SITE_TITLE.split(/[｜|]/);
+      if (parts.length > 1) { title = parts[0].trim(); sub = parts.slice(1).join(' ').trim(); }
+    }
+    $('.brand-title').textContent = title;
     $('.brand-sub').textContent = sub;
     $('.brand-sub').hidden = !sub;
-    document.title = pageTitle();
-  })();
+  }
+  function applyUiLang() {
+    document.documentElement.setAttribute('lang', UI_LANG === 'en' ? 'en' : 'zh-CN');
+    var lb = $('#langBtn');
+    if (lb) { lb.textContent = t('langBtn'); lb.setAttribute('aria-label', t('langAria')); lb.setAttribute('title', t('langAria')); }
+    $('#menuBtn').setAttribute('aria-label', t('menuAria'));
+    $('.brand').setAttribute('aria-label', t('homeAria'));
+    ['#searchInput', '#searchInputM'].forEach(function (sel) {
+      var inp = $(sel);
+      inp.setAttribute('placeholder', t('searchPh'));
+      inp.setAttribute('aria-label', t('searchAria'));
+    });
+    $('#searchClear').setAttribute('aria-label', t('clearSearch'));
+    $('#searchClearM').setAttribute('aria-label', t('clearSearch'));
+    $('#searchBtn').setAttribute('aria-label', t('searchBtnAria'));
+    $('#sidebar').setAttribute('aria-label', t('sidebarAria'));
+    $('#toTop').setAttribute('aria-label', t('toTopAria'));
+    applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
+    applyBrand();
+  }
+  var langBtn = $('#langBtn');
+  if (langBtn) langBtn.addEventListener('click', function () {
+    UI_LANG = UI_LANG === 'en' ? 'zh' : 'en';
+    store('xlf-ui-lang', UI_LANG);
+    applyUiLang();
+    if (state.view === 'article') {
+      var a = BY_ID[state.id];
+      state.showOrig = UI_LANG === 'en' && !!a && a.lang === 'en' && !!a._translated;
+    }
+    var y = window.scrollY;
+    render(true);
+    window.scrollTo(0, y);
+  });
+  applyUiLang();
 
   window.addEventListener('hashchange', function () { render(false); });
   render(false);
