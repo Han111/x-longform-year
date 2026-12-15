@@ -17,5 +17,7 @@ README.md
 DATA_README.md
 summary.md
 
-# 原始 JSON 数据（前端仅加载 data/articles.js）/ Raw JSON data (frontend only loads data/articles.js)
+# 原始合集数据（前端改为按需加载 data/index.json 与 data/articles/<id>.json）
+# Raw bundle data (frontend loads data/index.json and data/articles/<id>.json on demand)
 data/articles.json
+data/articles.js

@@ -524,3 +524,13 @@ mark { background: var(--mark); color: var(--mark-text); border-radius: 3px; pad
 
 .side-foot p { word-break: keep-all; }
 .card-foot .metrics { gap: 10px; }
+
+/* 加载与错误提示 / Loading and error states */
+.body-loading {
+  padding: 28px 0; color: var(--text-3); font-family: var(--sans); font-size: 14.5px;
+}
+.body-error {
+  padding: 24px 20px; border: 1px dashed var(--border-strong); border-radius: var(--radius);
+  text-align: center; color: var(--text-2); font-family: var(--sans); font-size: 14.5px;
+}
+.body-error p { margin: 0 0 12px; text-align: center; }
