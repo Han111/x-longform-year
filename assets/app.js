@@ -242,6 +242,12 @@
   function t(k) { return STR[UI_LANG][k]; }
   function catName(c) { return UI_LANG === 'en' ? (CAT_EN[c] || c) : c; }
   function siteTitle() { return UI_LANG === 'en' ? STR.en.siteTitle : SITE_TITLE; }
+  // 格式化含前缀 X 的中文站点标题，实现光学垂直居中 / Format CJK site title with leading 'X' for optical vertical centering
+  function formatBrandHTML(text) {
+    var m = String(text || '').match(/^X\s+([\u3400-\u9fff][\s\S]*)$/);
+    if (!m) return esc(text);
+    return '<span class="title-lockup"><span class="title-x">X</span><span>' + esc(m[1]) + '</span></span>';
+  }
   function titleOf(a) { return UI_LANG === 'en' && a.title_en ? a.title_en : a.title; }
   function summaryOf(a) { return UI_LANG === 'en' && a.summary_en ? a.summary_en : a.summary_zh; }
   function yearLabel(y) { return y === '未知' ? t('unknownYear') : y; }
@@ -434,7 +440,7 @@
     }
     var h = '<section class="hero ' + (state.cat ? catClass(state.cat) : 'c0') + '">';
     if (kicker) h += '<p class="hero-kicker">' + (state.cat && !state.q ? '<span class="cat-dot"></span>' : '') + esc(kicker) + '</p>';
-    h += '<h1>' + esc(title) + (state.year ? '<span class="hero-year">' + esc(t('yearSuffix')(yearLabel(state.year))) + '</span>' : '') + '</h1>';
+    h += '<h1>' + (state.q || state.cat ? esc(title) : formatBrandHTML(title)) + (state.year ? '<span class="hero-year">' + esc(t('yearSuffix')(yearLabel(state.year))) + '</span>' : '') + '</h1>';
     if (desc && !state.year) h += '<p class="hero-desc">' + esc(desc) + '</p>';
     h += '</section>';
 
@@ -904,7 +910,7 @@
       var parts = SITE_TITLE.split(/[｜|]/);
       if (parts.length > 1) { title = parts[0].trim(); sub = parts.slice(1).join(' ').trim(); }
     }
-    $('.brand-title').textContent = title;
+    $('.brand-title').innerHTML = formatBrandHTML(title);
     $('.brand-sub').textContent = sub;
     $('.brand-sub').hidden = !sub;
   }

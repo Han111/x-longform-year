@@ -98,8 +98,11 @@ button { font: inherit; color: inherit; }
 :root[data-theme="dark"] .brand-mark { color: #1a1411; }
 /* 品牌标题区：单行时与左侧徽标严格垂直居中 / Brand text block: vertically centered with mark when single-line */
 .brand-text { display: flex; flex-direction: column; justify-content: center; min-height: 34px; line-height: 1.2; }
-.brand-title { display: inline-flex; align-items: center; font-family: var(--serif); font-weight: 700; font-size: 17px; line-height: 1; letter-spacing: .02em; }
+.brand-title { display: inline-flex; align-items: center; font-family: var(--serif); font-weight: 700; font-size: 17px; line-height: 1; letter-spacing: .02em; transform: translateY(-0.06em); }
 .brand-sub { font-size: 11.5px; color: var(--text-3); letter-spacing: .12em; margin-top: 3px; }
+/* 中英文标题混排光学垂直居中（补偿宋体 X 与汉字基线差）/ Optical vertical centering for mixed 'X' + CJK serif title */
+.title-lockup { display: inline-flex; align-items: center; gap: .2em; line-height: 1; }
+.title-x { display: inline-block; font-size: 1.08em; line-height: 1; transform: translateY(0.06em); }
 
 .topbar-search { position: relative; flex: 1; max-width: 520px; margin-left: auto; }
 .topbar-search input, .mobile-search input {
