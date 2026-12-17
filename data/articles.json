@@ -56,7 +56,7 @@
  ],
  "articles": [
   {
-   "id": 2133218186254565598,
+   "id": "2133218186254565598",
    "category": "Vibe Coding 与视觉设计",
    "title": "Vibe Coding 已死！顶流主播靠“咆哮式编程”血洗硅谷，附24个最新黑话",
    "title_en": "Vibe Coding Is Dead: A Top Streamer's 'Loud Coding' Takes Silicon Valley, Plus 24 New Slang Terms",
@@ -81,7 +81,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133193820464677243,
+   "id": "2133193820464677243",
    "category": "AI 模型与产品",
    "title": "手把手教你零成本用 Colab L4 跑无审查版 Qwen4-35B-A3B",
    "title_en": "Running an Abliterated Qwen4-35B-A3B on a Colab L4, Step by Step",
@@ -106,7 +106,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133190727232602427,
+   "id": "2133190727232602427",
    "category": "AI 视频与内容创作",
    "title": "超简单Blender 和 Sculta，从0 教你上手做一个视频！",
    "title_en": "Blender and Sculta Made Simple: Make Your First 3D Video from Zero",
@@ -131,7 +131,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133187887227183402,
+   "id": "2133187887227183402",
    "category": "AI 视频与内容创作",
    "title": "66 块一人拍高定 TVC：告别 AI 抽卡感，Antigravity + Blender + LibTV 商业大片全实操（附两套 Skill）",
    "title_en": "A Solo Luxury TVC for 66 Yuan: Antigravity, Blender Previs and LibTV End-to-End Workflow",
@@ -156,7 +156,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133180433512972604,
+   "id": "2133180433512972604",
    "category": "AI 工具、Agent 与工作流",
    "title": "从零设计一个 Agent Sandbox：不靠 Docker，怎么做一键还原？",
    "title_en": "Designing an Agent Sandbox from Scratch: One-Click Rollback Without Docker",
@@ -181,7 +181,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133169389457506380,
+   "id": "2133169389457506380",
    "category": "独立开发与一人公司",
    "title": "做网站挂广告只知道 AdSense？这 6 类主流广告平台，不同流量阶段直接对号入座",
    "title_en": "Beyond AdSense: Six Mainstream Website Ad Platforms Matched to Your Traffic Stage",
@@ -206,7 +206,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133139112458866754,
+   "id": "2133139112458866754",
    "category": "AI 视频与内容创作",
    "title": "MiniMax H3 剪片不再熬夜｜开源本地 AI 自动剪辑器 DirectCut v1.0.0 实测：83 个 MCP 工具直接接管后期",
    "title_en": "DirectCut v1.0.0: An Open-Source Local AI Video Editor with 83 MCP Tools",
@@ -231,7 +231,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133135007782940765,
+   "id": "2133135007782940765",
    "category": "AI 工具、Agent 与工作流",
    "title": "从 29 元 ESP32 到进阶 RK3576：一篇讲透桌面 AI 机器人的选型、玩法与真实避坑",
    "title_en": "From a 29-Yuan ESP32 to the RK3576: Choosing, Building and Debugging Desktop AI Robots",
@@ -256,7 +256,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133097467763966114,
+   "id": "2133097467763966114",
    "category": "AI 视频与内容创作",
    "title": "商单月入 10 万？手把手教你用数字人做 AI 教程博主！（附超详细 SOP）",
    "title_en": "Earning Six Figures from Brand Deals: A Step-by-Step SOP for AI Tutorial Creators Using Digital Humans",
@@ -281,7 +281,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133038537331417096,
+   "id": "2133038537331417096",
    "category": "行业动态与观点",
    "title": "从分治到混战，科技巨头的“军阀化”",
    "title_en": "From Divided Turf to Open Melee: The 'Warlordization' of Tech Giants",
@@ -306,7 +306,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133014014699659589,
+   "id": "2133014014699659589",
    "category": "AI 工具、Agent 与工作流",
    "title": "拆透三种主流 Agent 架构哲学：Claude Code、Codex 与 DeepSeek Harness 到底差在哪？",
    "title_en": "Three Agent Architecture Philosophies: Claude Code, Codex, and DeepSeek Harness",
@@ -331,7 +331,7 @@
    "is_x_article": true
   },
   {
-   "id": 2133005127338619122,
+   "id": "2133005127338619122",
    "category": "AI 视频与内容创作",
    "title": "保姆级爆款复刻，做自媒体起号从未如此简单",
    "title_en": "A Step-by-Step Guide to Recreating Viral Posts and Growing a Social Account",
@@ -356,7 +356,7 @@
    "is_x_article": true
   },
   {
-   "id": 2132999229400572065,
+   "id": "2132999229400572065",
    "category": "AI 模型与产品",
    "title": "分享5种GPT-6.3 Astra的多模态神级玩法，我愿称之为当代赛博魔法",
    "title_en": "Five Wild Multimodal Tricks with GPT-6.3 Astra: Modern Cyber-Magic",
@@ -381,7 +381,7 @@
    "is_x_article": true
   },
   {
-   "id": 2132907400311304557,
+   "id": "2132907400311304557",
    "category": "独立开发与一人公司",
    "title": "1047 Games 发生了什么：Splitgate 系列的完整复盘",
    "title_en": "What happened at 1047 Games",
@@ -407,7 +407,7 @@
    "is_x_article": true
   },
   {
-   "id": 2132898744165392806,
+   "id": "2132898744165392806",
    "category": "行业动态与观点",
    "title": "你能给太阳申请专利吗？为什么 AI 必须保持开放科学，尤其是在当下",
    "title_en": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
@@ -433,7 +433,7 @@
    "is_x_article": true
   },
   {
-   "id": 2132873173784027518,
+   "id": "2132873173784027518",
    "category": "AI 工具、Agent 与工作流",
    "title": "[译] 别再狂改 Prompt 了！AI Agent 四层架构全景拆解",
    "title_en": "Stop Tweaking Prompts: A Full Breakdown of the Four-Layer AI Agent Stack",
@@ -1798,7 +1798,7 @@
    "is_x_article": true
   },
   {
-   "id": 2131305004455846239,
+   "id": "2131305004455846239",
    "category": "AI 视频与内容创作",
    "title": "AI 视频的下一个竞争壁垒是审美：13 种顶级画风，附完整提示词",
    "title_en": "Taste Is AI Video's Next Moat: 13 Top Visual Styles with Full Prompts",
@@ -1938,7 +1938,7 @@
    "is_x_article": true
   },
   {
-   "id": 2130689488724922756,
+   "id": "2130689488724922756",
    "category": "独立开发与一人公司",
    "title": "我的一人 AI 团队：用 Orca 同时管研发、运维和增长",
    "title_en": "My One-Person AI Team: Running Dev, Ops and Growth with Orca",
@@ -2148,7 +2148,7 @@
    "is_x_article": false
   },
   {
-   "id": 2129542912577028537,
+   "id": "2129542912577028537",
    "category": "AI 模型与产品",
    "title": "垂直领域小模型，将成为主流",
    "title_en": "Vertical Small Models Will Become the Mainstream",
@@ -2196,7 +2196,7 @@
    "is_x_article": true
   },
   {
-   "id": 2129497516995395962,
+   "id": "2129497516995395962",
    "category": "写作与公众号",
    "title": "十个月、近 300 期内容、全网十万粉：我的自媒体实战复盘",
    "title_en": "Ten Months, 300 Episodes, 100K Followers: My Creator Retrospective",
@@ -2244,7 +2244,7 @@
    "is_x_article": true
   },
   {
-   "id": 2128714883801968929,
+   "id": "2128714883801968929",
    "category": "行业动态与观点",
    "title": "Personal Agent 生态笔记：现状、产品、技术、商业化与风险",
    "title_en": "Personal Agent Ecosystem Notes: Products, Tech, Monetization and Risks",
@@ -2338,7 +2338,7 @@
    "is_x_article": true
   },
   {
-   "id": 2127067469160530386,
+   "id": "2127067469160530386",
    "category": "写作与公众号",
    "title": "稿子总被说有 AI 味？做一个写作风格 Skill，保姆级 5 步，8 条规则公开",
    "title_en": "Drafts Called 'AI-Flavored'? Build a Writing-Style Skill in 5 Steps",
@@ -2363,7 +2363,7 @@
    "is_x_article": true
   },
   {
-   "id": 2126278410096029804,
+   "id": "2126278410096029804",
    "category": "AI 视频与内容创作",
    "title": "全面拆解：Codex制作定格动画的思路与方法",
    "title_en": "Deconstructing Stop-Motion Animation Made with Codex",
@@ -2457,7 +2457,7 @@
    "is_x_article": true
   },
   {
-   "id": 2123784333018456547,
+   "id": "2123784333018456547",
    "category": "AI 工具、Agent 与工作流",
    "title": "写给你和 Agent 的普世智慧：12 条知识工作者的底层常识与执行规则（附开源 Skill uw-mode）",
    "title_en": "Universal Wisdom for You and Your Agent: 12 Rules for Knowledge Workers",
@@ -2482,7 +2482,7 @@
    "is_x_article": true
   },
   {
-   "id": 2123725927414972793,
+   "id": "2123725927414972793",
    "category": "Vibe Coding 与视觉设计",
    "title": "不用等版号！一个人靠 AI 搓出 3D 小游戏直接过审上线，从建游到接广告赚钱的全套开源工具全公开",
    "title_en": "No License Wait: One Person Shipping a 3D Mini-Game with AI, from Build to Ads",
@@ -2507,7 +2507,7 @@
    "is_x_article": true
   },
   {
-   "id": 2123305417698922927,
+   "id": "2123305417698922927",
    "category": "竖屏短剧与漫剧",
    "title": "万字长文 ｜ AI 漫剧制作从 0 - 1 教程：Claude + Seedance 最佳搭档",
    "title_en": "AI Comic-Drama from 0 to 1: Claude plus Seedance as the Ideal Pair",
@@ -2532,7 +2532,7 @@
    "is_x_article": true
   },
   {
-   "id": 2122266042491642027,
+   "id": "2122266042491642027",
    "category": "AI 工具、Agent 与工作流",
    "title": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田",
    "title_en": "My AI Creator Workbench, Open-Sourced: One Person Running Publishing and Monitoring for 7 Platforms",
@@ -2672,7 +2672,7 @@
    "is_x_article": true
   },
   {
-   "id": 2116740089724207555,
+   "id": "2116740089724207555",
    "category": "AI 工具、Agent 与工作流",
    "title": "十分钟精读 DSH Super Agent：从 Paper 到 PRD",
    "title_en": "DSH Super Agent in Ten Minutes: From Paper to PRD",
@@ -2697,7 +2697,7 @@
    "is_x_article": true
   },
   {
-   "id": 2116726197111648426,
+   "id": "2116726197111648426",
    "category": "独立开发与一人公司",
    "title": "Grok Bot 出海增长实战｜一个人 + 22 个 Bot，跑通20+社媒渠道、SEO/AEO、外链、视频、竞品调研",
    "title_en": "Grok Bot Growth in Practice: One Person plus 22 Bots across 20+ Channels",
@@ -2837,7 +2837,7 @@
    "is_x_article": true
   },
   {
-   "id": 2108470868678762867,
+   "id": "2108470868678762867",
    "category": "独立开发与一人公司",
    "title": "独立开发者收款指南，国内海外 11 种方式怎么选",
    "title_en": "A Payment Guide for Indie Developers: Choosing among 11 Domestic and Overseas Options",
@@ -2931,7 +2931,7 @@
    "is_x_article": true
   },
   {
-   "id": 2105453277643211214,
+   "id": "2105453277643211214",
    "category": "AI 工具、Agent 与工作流",
    "title": "从0到1 构建AI 知识工作流，Obsidian笔记入门",
    "title_en": "Building an AI Knowledge Workflow from Zero: Obsidian for Beginners",
@@ -2979,7 +2979,7 @@
    "is_x_article": true
   },
   {
-   "id": 2104255377248575788,
+   "id": "2104255377248575788",
    "category": "AI 工具、Agent 与工作流",
    "title": "怎样把你的经验教给 AI？这套方法已经间接带来七位数收入",
    "title_en": "How Do You Teach AI Your Experience?",
@@ -3050,7 +3050,7 @@
    "is_x_article": true
   },
   {
-   "id": 2102240456092626951,
+   "id": "2102240456092626951",
    "category": "AI 视频与内容创作",
    "title": "我把 463 个 AI 视频做成了 Skill 和提示语模版，全都开源！",
    "title_en": "I Turned 463 AI Videos into Skills and Prompt Templates — All Open Source",
@@ -3098,7 +3098,7 @@
    "is_x_article": true
   },
   {
-   "id": 2101871814343319615,
+   "id": "2101871814343319615",
    "category": "独立开发与一人公司",
    "title": "出海工具 App 选品指南：小团队和独立开发者怎么选方向（万字长文）",
    "title_en": "Choosing a Direction for Overseas Tool Apps: A Guide for Small Teams",
@@ -3123,7 +3123,7 @@
    "is_x_article": true
   },
   {
-   "id": 2099663169446969491,
+   "id": "2099663169446969491",
    "category": "行业动态与观点",
    "title": "拆完 Palantir 的本体论，我发现国内 99% 的 FDE 都是扯淡",
    "title_en": "After Dissecting Palantir's Ontology, I Find 99% of Domestic FDE Is Nonsense",
@@ -3171,7 +3171,7 @@
    "is_x_article": true
   },
   {
-   "id": 2099415429831876747,
+   "id": "2099415429831876747",
    "category": "独立开发与一人公司",
    "title": "万字长文｜Web出海第一步，从选需求到关键词研究，教你选出第一个赚美刀的方向",
    "title_en": "Web Products for Global Markets, Step 1: From Finding Demand to Keyword Research",
@@ -3196,7 +3196,7 @@
    "is_x_article": true
   },
   {
-   "id": 2099097799065567705,
+   "id": "2099097799065567705",
    "category": "写作与公众号",
    "title": "深度复盘｜一个月我如何从 0 做到 2 万粉",
    "title_en": "Deep Retrospective: How I Went from 0 to 20,000 Followers in One Month",
@@ -3612,7 +3612,7 @@
    "is_x_article": true
   },
   {
-   "id": 2095046113443127596,
+   "id": "2095046113443127596",
    "category": "AI 工具、Agent 与工作流",
    "title": "万字长文｜企业 AI 知识库从 0 到 1 真实交付指南：数据治理、权限、测试与验收（附落地检查清单）",
    "title_en": "Enterprise AI Knowledge Bases from 0 to 1: A Real Delivery Guide",
@@ -3821,7 +3821,7 @@
    "is_x_article": true
   },
   {
-   "id": 2094008690311659575,
+   "id": "2094008690311659575",
    "category": "AI 工具、Agent 与工作流",
    "title": "万字长文 | 最强 AI 工作台 Cherry Studio 从入门到精通（含本地模型部署）",
    "title_en": "The Ultimate AI Workbench: Cherry Studio from Beginner to Pro (with Local Model Deployment)",
@@ -4330,7 +4330,7 @@
    "is_x_article": true
   },
   {
-   "id": 2088967155484418081,
+   "id": "2088967155484418081",
    "category": "独立开发与一人公司",
    "title": "Mole 出 Mac 版后，用户教会了我做产品 ",
    "title_en": "After Mole Went Mac, Users Taught Me How to Build Products",
@@ -4401,7 +4401,7 @@
    "is_x_article": true
   },
   {
-   "id": 2088570279341789221,
+   "id": "2088570279341789221",
    "category": "AI 工具、Agent 与工作流",
    "title": "AI 落地最重要的两件事：权限管理 & 证据门禁",
    "title_en": "The Two Things That Matter Most in AI Deployment: Permission Management and Evidence Gates",
@@ -4426,7 +4426,7 @@
    "is_x_article": true
   },
   {
-   "id": 2088163035521437982,
+   "id": "2088163035521437982",
    "category": "AI 工具、Agent 与工作流",
    "title": "DeepSeek Harness 从 0 到 1详细拆解",
    "title_en": "DeepSeek Harness from 0 to 1: A Detailed Breakdown",
@@ -4957,7 +4957,7 @@
    "is_x_article": true
   },
   {
-   "id": 2080866171528618278,
+   "id": "2080866171528618278",
    "category": "Vibe Coding 与视觉设计",
    "title": "PI > ClaudeCode/Codex?",
    "title_en": "Pi > Claude Code / Codex?",
@@ -5074,7 +5074,7 @@
    "is_x_article": true
   },
   {
-   "id": 2078334003007082916,
+   "id": "2078334003007082916",
    "category": "AI 模型与产品",
    "title": "Kimi K3实测，让我不敢相信这是国产模型",
    "title_en": "Hands-On with Kimi K3: I Can't Believe This Is a Domestic Model",
@@ -5191,7 +5191,7 @@
    "is_x_article": true
   },
   {
-   "id": 2074728162018152817,
+   "id": "2074728162018152817",
    "category": "Vibe Coding 与视觉设计",
    "title": "开源一个非常漂亮的文章配图 Skill",
    "title_en": "Open-Sourcing a Beautiful Article Illustration Skill",
@@ -5216,7 +5216,7 @@
    "is_x_article": true
   },
   {
-   "id": 2074347810619543722,
+   "id": "2074347810619543722",
    "category": "AI 工具、Agent 与工作流",
    "title": "从零开始玩转循环 (Getting started with loops)【译】",
    "title_en": "Getting Started with Loops (Translated)",
@@ -5241,7 +5241,7 @@
    "is_x_article": true
   },
   {
-   "id": 2073752063591473242,
+   "id": "2073752063591473242",
    "category": "AI 视频与内容创作",
    "title": "Codex自动化剪辑从0到1，开源我在抖音赚了5W+的剪辑工作流【万字长文】",
    "title_en": "Codex Automated Editing from 0 to 1: Open-Sourcing the Workflow Behind My Douyin Videos",
@@ -5266,7 +5266,7 @@
    "is_x_article": true
   },
   {
-   "id": 2067476685453447413,
+   "id": "2067476685453447413",
    "category": "写作与公众号",
    "title": "分享10本我觉得AI时代应该必读的好书。",
    "title_en": "10 Books I Believe Are Essential Reading in the AI Era",
@@ -5291,7 +5291,7 @@
    "is_x_article": true
   },
   {
-   "id": 2066146382327484484,
+   "id": "2066146382327484484",
    "category": "AI 工具、Agent 与工作流",
    "title": "开源「鲁班」Skill，Claude Fable 5下线前跑通的升级工作流！",
    "title_en": "Open-Sourcing the Luban Skill: An Upgrade Workflow Finished Before Fable 5 Went Offline",
@@ -5316,7 +5316,7 @@
    "is_x_article": true
   },
   {
-   "id": 2065232309310427565,
+   "id": "2065232309310427565",
    "category": "行业动态与观点",
    "title": "万字长文：做了些爆款 Skills 以后，我对 Skills 的看法",
    "title_en": "10,000 Characters: What I Think about Skills after Building Several Viral Ones",
@@ -5341,7 +5341,7 @@
    "is_x_article": true
   },
   {
-   "id": 2064610064384802874,
+   "id": "2064610064384802874",
    "category": "Vibe Coding 与视觉设计",
    "title": "PPT Skills 实测：谁能生成一份能直接拿去讲的 PPT",
    "title_en": "PPT Skills Tested: Which One Produces a Deck You Can Actually Present?",
@@ -5366,7 +5366,7 @@
    "is_x_article": true
   },
   {
-   "id": 2064127981161959567,
+   "id": "2064127981161959567",
    "category": "AI 工具、Agent 与工作流",
    "title": "Loop Engineering（循环工程）",
    "title_en": "Loop Engineering.",
@@ -5392,7 +5392,7 @@
    "is_x_article": true
   },
   {
-   "id": 2054396603197505745,
+   "id": "2054396603197505745",
    "category": "AI 工具、Agent 与工作流",
    "title": "AI Agent 是如何记住东西？从原理到实战详细解释",
    "title_en": "How AI Agents Remember: From Principles to Practice",
@@ -5417,7 +5417,7 @@
    "is_x_article": true
   },
   {
-   "id": 2053657613460771142,
+   "id": "2053657613460771142",
    "category": "Vibe Coding 与视觉设计",
    "title": "压进我十年设计经验的 PPT Skills，迎来大波更新",
    "title_en": "My PPT Skill, Packed with Ten Years of Design Experience, Gets a Major Update",
@@ -5442,7 +5442,7 @@
    "is_x_article": true
   },
   {
-   "id": 2043555868902637845,
+   "id": "2043555868902637845",
    "category": "AI 工具、Agent 与工作流",
    "title": "分享一个我用了2年的深度研究Prompt，半小时帮你搞懂任何陌生领域。",
    "title_en": "The Deep-Research Prompt I've Used for Two Years: Understand Any Field in Half an Hour",
@@ -5467,7 +5467,7 @@
    "is_x_article": true
   },
   {
-   "id": 2039596877650551056,
+   "id": "2039596877650551056",
    "category": "AI 工具、Agent 与工作流",
    "title": "实战教学:从0到1写出一个你自己的Skill",
    "title_en": "Hands-On: Build Your Own Skill from Zero to One",
@@ -5492,7 +5492,7 @@
    "is_x_article": true
   },
   {
-   "id": 2033949937936085378,
+   "id": "2033949937936085378",
    "category": "AI 工具、Agent 与工作流",
    "title": "构建 Claude Code 的经验：我们如何使用 Skills",
    "title_en": "Lessons from Building Claude Code: How We Use Skills",
@@ -5518,7 +5518,7 @@
    "is_x_article": true
   },
   {
-   "id": 2031235958046359677,
+   "id": "2031235958046359677",
    "category": "行业动态与观点",
    "title": "人人都在装龙虾，但装完之后能干嘛？",
    "title_en": "Everyone Is Installing OpenClaw — but What Do You Do with It Afterwards?",
@@ -5543,7 +5543,7 @@
    "is_x_article": true
   },
   {
-   "id": 2031051115169808685,
+   "id": "2031051115169808685",
    "category": "行业动态与观点",
    "title": "编码 Agent 如何重塑工程、产品与设计",
    "title_en": "How Coding Agents Are Reshaping Engineering, Product and Design",
@@ -5569,7 +5569,7 @@
    "is_x_article": true
   },
   {
-   "id": 2029680516568600933,
+   "id": "2029680516568600933",
    "category": "行业动态与观点",
    "title": "服务：新的软件",
    "title_en": "Services: The New Software",
@@ -5618,7 +5618,7 @@
    "is_x_article": true
   },
   {
-   "id": 2027463795355095314,
+   "id": "2027463795355095314",
    "category": "AI 工具、Agent 与工作流",
    "title": "构建 Claude Code 的经验：像 Agent 一样看问题",
    "title_en": "Lessons from Building Claude Code: Seeing like an Agent",
@@ -5667,7 +5667,7 @@
    "is_x_article": true
   },
   {
-   "id": 2016345064130412548,
+   "id": "2016345064130412548",
    "category": "AI 工具、Agent 与工作流",
    "title": "保姆级Clawdbot教程来了，但我还是想劝大家悠着点。",
    "title_en": "A Beginner's Clawdbot Tutorial — and Why You Should Still Take It Slow",
@@ -5715,7 +5715,7 @@
    "is_x_article": true
   },
   {
-   "id": 2013812311388229792,
+   "id": "2013812311388229792",
    "category": "AI 工具、Agent 与工作流",
    "title": "Skills的最正确用法，是将整个Github压缩成你自己的超级技能库。",
    "title_en": "The Right Way to Use Skills: Compress All of GitHub into Your Own Super Skill Library",
@@ -5740,7 +5740,7 @@
    "is_x_article": true
   },
   {
-   "id": 2013195489731309798,
+   "id": "2013195489731309798",
    "category": "写作与公众号",
    "title": "我做内容的10条私藏方法论，今天都拿出来分享给你们了。",
    "title_en": "My 10 Hard-Won Rules for Making Content",
@@ -5765,7 +5765,7 @@
    "is_x_article": true
   },
   {
-   "id": 2012041624747168068,
+   "id": "2012041624747168068",
    "category": "AI 视频与内容创作",
    "title": "火爆全网的《卢浮宫小猫》AI视频万字创作心得分享，这可能是他们最毫无保留的一次。",
    "title_en": "The Viral 'Louvre Cat' AI Video: A 10,000-Character Creative Debrief",
@@ -5836,7 +5836,7 @@
    "is_x_article": true
   },
   {
-   "id": 2008495347115630701,
+   "id": "2008495347115630701",
    "category": "AI 工具、Agent 与工作流",
    "title": "上下文工程实用指南",
    "title_en": "a practical guide to context engineering",
@@ -5885,7 +5885,7 @@
    "is_x_article": false
   },
   {
-   "id": 2006352820140749073,
+   "id": "2006352820140749073",
    "category": "AI 工具、Agent 与工作流",
    "title": "我如何用 Agent 编程，尽管我并不“懂技术”",
    "title_en": "How I code with agents, without being 'technical'",
@@ -5981,7 +5981,7 @@
    "is_x_article": false
   },
   {
-   "id": 2005610738149433683,
+   "id": "2005610738149433683",
    "category": "Vibe Coding 与视觉设计",
    "title": "Vibe Coding：写给所有人的实用指南",
    "title_en": "vibe coding: a practical guide for literally everyone",
@@ -6007,7 +6007,7 @@
    "is_x_article": true
   },
   {
-   "id": 2005419365450252425,
+   "id": "2005419365450252425",
    "category": "AI 工具、Agent 与工作流",
    "title": "开源模型质变：Claude Code 超级小白入门指南",
    "title_en": "Open-Source Models Reach a Turning Point: A Super-Beginner's Guide to Claude Code",
@@ -6032,7 +6032,7 @@
    "is_x_article": true
   },
   {
-   "id": 2003525933534179480,
+   "id": "2003525933534179480",
    "category": "AI 工具、Agent 与工作流",
    "title": "AI 的万亿美元机会：上下文图谱",
    "title_en": "AI’s trillion-dollar opportunity: Context graphs",
@@ -6127,7 +6127,7 @@
    "is_x_article": false
   },
   {
-   "id": 1986503070734557568,
+   "id": "1986503070734557568",
    "category": "行业动态与观点",
    "title": "Soumith Chintala 告别 Meta 与 PyTorch：十一年回顾",
    "title_en": "Soumith Chintala Says Goodbye to Meta and PyTorch: An Eleven-Year Retrospective",
@@ -6153,7 +6153,7 @@
    "content_original": "Leaving Meta and PyTorch\n\nI'm stepping down from PyTorch and leaving Meta on November 17th.\n\ntl;dr: Didn't want to be doing PyTorch forever, seemed like the perfect time to transition right after I got back from a long leave and the project built itself around me.\n\nEleven years at Meta. Nearly all my professional life. Making many friends for life. Almost eight years leading PyTorch, taking it from nothing to 90%+ adoption in AI. Walking away from this was one of the hardest things I've ever done. But I'm leaving with a full heart.\n\nPyTorch handles exascale training now. It powers foundation models that are redefining intelligence. It's in production at virtually every major AI company. It's taught in classrooms from MIT to rural India. The tools I dreamed about making accessible? They are. The barrier to entry I wanted to lower? It's almost gone.\n\nTo be clear, there’s so much more to do. As long as AI evolves at a breakneck pace, PyTorch will continue to play catch up. Obsessing over the yet-to-come sometimes makes us forget how much we’ve already done.\n\nTo everyone who built this with me—who believed research should be joyful, that tools should be elegant, that open source changes everything—thank you. This wasn't my journey. It was ours.\n\nWhat's next for me? Something small. Something new. Something I don't fully understand yet. Something uncomfortable. I could have moved to something else inside Meta. But I needed to know what's out there. I needed to do something small again. I couldn't live with the counterfactual regret of never trying something outside Meta.\n\nIt's very hard to leave. I probably have one of the AI industry’s most leveraged seats, I lead the software layer that powers the entire AI industry. Every major AI company and hardware vendor are on a speed dial. This kind of power is really hard to give up. But curiosity ultimately won out in my head.\n\nKeep making AI delicious and accessible. I'll be watching. Probably filing issues. Definitely staying involved.\n\nIs PyTorch going to be okay?\n\nI don't want to be doing PyTorch forever. I don't want to be like Guido or Linus— bound to a single thing for decades. Last November, coinciding with the birth of my daughter, I started planning my exit with Aparna. My goal was to leave PyTorch in a good and stable place. \n\nBy this August, during the second half of my parental leave, I knew: Edward, Suo, Alban, Greg, John, Joe and Jana were ready. The team faced hard people, product, technical and organizational problems and didn’t feel the need to lean back on me to solve these for them (unlike in the past). The product story they crafted for the PyTorch Conference was coherent—really coherent. The things I'd flagged red were turning healthy. The project didn't need me anymore. Unlike 2020-2022 (when I stepped down to go do robotics and came back when Lin, Dima and Dwarak left), I have strong confidence that this time PyTorch is truly resilient. The most aligned culture carriers of PyTorch – Greg, Alban, Ed, Jason and Joe are at the decision table now, and people with strong value alignment – Suo, John and Jana have joined them at the table. And there’s a long list of equally value-aligned people willing to sit at the table should any of these people leave. There are many little things that make up my confidence on the people – John worked on Julia and open-source for a very long time (in fact we hacked a Torch.jl in 2015), Suo has been the strongest systems builder and strategic partner I’ve had for the past two years, and Jana worked on resilient core systems for a very long time, I’ve had long technical and organizational discussions with her over the past few months that give me confidence. And the product lineup and execution in 2025 should be sufficient evidence for any remaining doubt.\n\nI’m confident that this band of PyTorchers are going to do exceptionally well. PyTorch might change in flavor because I no longer impose my own taste from the top, but I’m confident that the values are going to stay intact and the product is going to be awesome.\n\nMy time at Meta\n\nThe early years of FAIR were absolutely magical. I was part of a small family of absolutely brilliant people building state-of-the-art AI out in the open. From working on GANs with Emily Denton, Rob Fergus, Leon Bottou, Martin Arjovsky and the (now legendary) Alec Radford to building Starcraft bots with Gabriel Synnaeve, to building the first FAIR Cluster with Howard Mansell, to working on object detection with Adam Lerer and Piotr Dollar, to building PyTorch. It was more fun than I can describe in words. 2015 and 2016 were probably the most productive and professionally enjoyable years of my life. I’ll probably romanticize this period of my life forever.\n\nWhen I joined FAIR, I had massive impostor syndrome, and the first 3 months were very very difficult. I can’t credit Andrew Tulloch enough for being the most thoughtful, kind and welcoming mentor, without whom I wouldn’t have made it. I’m so damn bullish for Meta just from the fact that he’s back.\n\n---\n\nMy time on PyTorch was special.\n\nI loved every part of building it—designing it, managing it, being the PM, TL, comms lead, doc engineer, release engineer, squashing bugs, growth hacking, turning it into a coherent product with hundreds of people, transitioning it to industry stakeholdership – the whole nine yards. \n\nTo the core PyTorch team at Meta: the engineers, researchers, open-source maintainers, docs writers, CI infrastructure folks, hardware partners, the community builders. To the hundreds more inside and outside Meta—thank you. You turned a library into a movement.\n\nThere are too many people to credit and thank, but I can't not mention Adam Paszke, Sam Gross, Greg Chanan, Joe Spisak, Alban Desmaison, Edward Yang, Richard Zou, Tongzhou Wang, Francisco Massa, Luca Antiga, Andreas Köpf, Zach DeVito, Zeming Lin, Adam Lerer, Howard Mansell and Natalia Gimelshein. And Schrep. They made the launch happen. And so many more people became centrally important later: Lu Fang, Xiaodong Wang, Junjie Bai, Nikita Shulga, Horace He, Mark Saroufim, Jason Ansel, Dmytro Dzhulgakov, Yangqing Jia, Geeta Chauhan, Will Constable, Briah Hirsh, Jane Xu, Mario Lezcano, Piotr Balecki, Yinghai Lu, Less Wright, Andrew Tulloch, Bruce Lin, Woo Kim, Helen Suk, Chris Gottbrath, Peng Wu, Joe Isaacson, Eli Uriegas, Tristan Rice, Yanan Cao, Elias Ellison, Animesh Jain, Peter Noordhuis, Tianyu Liu, Yifu Wang, Lin Qiao and hundreds more. It’s criminal of me to not take the space to list out everyone else I should be mentioning here. PyTorch is nothing without its people ❤️.\n\nThe most joyful moments of building PyTorch was meeting users eager to share their happiness, love and feedback. I remember a grad student coming to me at Neurips 2017, in a slurring emotional voice he said he’d been trying to make progress on his research for 3 years but within 3 months of using PyTorch he made so much progress that he was ready to graduate. That moment made it tangible that what we do matters, a lot, to a lot of people, even if you don't constantly hear from them. I do miss the intimacy of the PyTorch community, with a 300 person conference that felt like an extended family gathering, but I feel that’s a small price to pay considering the scale of impact PyTorch is truly having today – yes the Conference is now 3,000 people where market-moving deals get brokered, but it’s helping orders of magnitude more people to do their best AI work. I miss the intimacy, but I'm proud of that growth.\n\n---\n\nTo Mark Zuckerberg and Mike Schroepfer, who believed that open-sourcing is fundamentally important and is a sound business strategy. This is so hard to understand for most people within the course of business, but we’ve run lock-step on this strategy without ever having to discuss it. Without you two, neither FAIR nor PyTorch would’ve happened. And those mean so much to me.\n\nTo Yann LeCun and Rob Fergus, for building the magical early FAIR that I so revere.\n\nTo Aparna Ramani, a leader that I find so rare at Meta in her ability to hold a really high bar for the org, technically brilliant with the span to discuss deep infra systems and industry-strategy within the same conversation and for being an absolute execution-machine! I’ve learned so much from you.\n\nTo Santosh, Kaushik, Delia, Oldham and Ben for being so welcoming to Infra. For someone coming over from FAIR with a wildly different culture, you all made me feel at home and made me part of the family, and thank you for that.\n\nTo all my managers who've championed me through the PSC video game – Serkan, Howard, Jerome, Abhijit, Yoram, Joelle, Aparna and Damien – I owe you a lifetime of drinks.\n\n---\n\nSigning off for now.\n\n—Soumith"
   },
   {
-   "id": 1979644538185752935,
+   "id": "1979644538185752935",
    "category": "AI 模型与产品",
    "title": "Karpathy 复盘 Dwarkesh 播客：AGI 时间线与强化学习之惑",
    "title_en": "Karpathy Recaps the Dwarkesh Podcast: AGI Timelines and the Puzzle of Reinforcement Learning",
@@ -6179,7 +6179,7 @@
    "content_original": "My pleasure to come on Dwarkesh last week, I thought the questions and conversation were really good.\n\nI re-watched the pod just now too. First of all, yes I know, and I'm sorry that I speak so fast :). It's to my detriment because sometimes my speaking thread out-executes my thinking thread, so I think I botched a few explanations due to that, and sometimes I was also nervous that I'm going too much on a tangent or too deep into something relatively spurious. Anyway, a few notes/pointers:\n\nAGI timelines. My comments on AGI timelines looks to be the most trending part of the early response. This is the \"decade of agents\" is a reference to this earlier tweet https://x.com/karpathy/status/1882544526033924438 Basically my AI timelines are about 5-10X pessimistic w.r.t. what you'll find in your neighborhood SF AI house party or on your twitter timeline, but still quite optimistic w.r.t. a rising tide of AI deniers and skeptics. The apparent conflict is not: imo we simultaneously 1) saw a huge amount of progress in recent years with LLMs while 2) there is still a lot of work remaining (grunt work, integration work, sensors and actuators to the physical world, societal work, safety and security work (jailbreaks, poisoning, etc.)) and also research to get done before we have an entity that you'd prefer to hire over a person for an arbitrary job in the world. I think that overall, 10 years should otherwise be a very bullish timeline for AGI, it's only in contrast to present hype that it doesn't feel that way.\n\nAnimals vs Ghosts. My earlier writeup on Sutton's podcast https://x.com/karpathy/status/1973435013875314729 . I am suspicious that there is a single simple algorithm you can let loose on the world and it learns everything from scratch. If someone builds such a thing, I will be wrong and it will be the most incredible breakthrough in AI. In my mind, animals are not an example of this at all - they are prepackaged with a ton of intelligence by evolution and the learning they do is quite minimal overall (example: Zebra at birth). Putting our engineering hats on, we're not going to redo evolution. But with LLMs we have stumbled by an alternative approach to \"prepackage\" a ton of intelligence in a neural network - not by evolution, but by predicting the next token over the internet. This approach leads to a different kind of entity in the intelligence space. Distinct from animals, more like ghosts or spirits. But we can (and should) make them more animal like over time and in some ways that's what a lot of frontier work is about.\n\nOn RL. I've critiqued RL a few times already, e.g. https://x.com/karpathy/status/1944435412489171119 . First, you're \"sucking supervision through a straw\", so I think the signal/flop is very bad. RL is also very noisy because a completion might have lots of errors that might get encourages (if you happen to stumble to the right answer), and conversely brilliant insight tokens that might get discouraged (if you happen to screw up later). Process supervision and LLM judges have issues too. I think we'll see alternative learning paradigms. I am long \"agentic interaction\" but short \"reinforcement learning\" https://x.com/karpathy/status/1960803117689397543. I've seen a number of papers pop up recently that are imo barking up the right tree along the lines of what I called \"system prompt learning\" https://x.com/karpathy/status/1921368644069765486 , but I think there is also a gap between ideas on arxiv and actual, at scale implementation at an LLM frontier lab that works in a general way. I am overall quite optimistic that we'll see good progress on this dimension of remaining work quite soon, and e.g. I'd even say ChatGPT memory and so on are primordial deployed examples of new learning paradigms.\n\nCognitive core. My earlier post on \"cognitive core\": https://x.com/karpathy/status/1938626382248149433 , the idea of stripping down LLMs, of making it harder for them to memorize, or actively stripping away their memory, to make them better at generalization. Otherwise they lean too hard on what they've memorized. Humans can't memorize so easily, which now looks more like a feature than a bug by contrast. Maybe the inability to memorize is a kind of regularization. Also my post from a while back on how the trend in model size is \"backwards\" and why \"the models have to first get larger before they can get smaller\" https://x.com/karpathy/status/1814038096218083497\n\nTime travel to Yann LeCun 1989. This is the post that I did a very hasty/bad job of describing on the pod: https://x.com/karpathy/status/1503394811188973569 . Basically - how much could you improve Yann LeCun's results with the knowledge of 33 years of algorithmic progress? How constrained were the results by each of algorithms, data, and compute? Case study there of.\n\nnanochat. My end-to-end implementation of the ChatGPT training/inference pipeline (the bare essentials) https://x.com/karpathy/status/1977755427569111362\n\nOn LLM agents. My critique of the industry is more in overshooting the tooling w.r.t. present capability. I live in what I view as an intermediate world where I want to collaborate with LLMs and where our pros/cons are matched up. The industry lives in a future where fully autonomous entities collaborate in parallel to write all the code and humans are useless. For example, I don't want an Agent that goes off for 20 minutes and comes back with 1,000 lines of code. I certainly don't feel ready to supervise a team of 10 of them. I'd like to go in chunks that I can keep in my head, where an LLM explains the code that it is writing. I'd like it to prove to me that what it did is correct, I want it to pull the API docs and show me that it used things correctly. I want it to make fewer assumptions and ask/collaborate with me when not sure about something. I want to learn along the way and become better as a programmer, not just get served mountains of code that I'm told works. I just think the tools should be more realistic w.r.t. their capability and how they fit into the industry today, and I fear that if this isn't done well we might end up with mountains of slop accumulating across software, and an increase in vulnerabilities, security breaches and etc. https://x.com/karpathy/status/1915581920022585597\n\nJob automation. How the radiologists are doing great https://x.com/karpathy/status/1971220449515516391 and what jobs are more susceptible to automation and why.\n\nPhysics. Children should learn physics in early education not because they go on to do physics, but because it is the subject that best boots up a brain. Physicists are the intellectual embryonic stem cell https://x.com/karpathy/status/1929699637063307286 I have a longer post that has been half-written in my drafts for ~year, which I hope to finish soon.\n\nThanks again Dwarkesh for having me over!"
   },
   {
-   "id": 1973435013875314729,
+   "id": "1973435013875314729",
    "category": "AI 模型与产品",
    "title": "Karpathy 听 Sutton 播客有感：《苦涩的教训》与 LLM 的新范式",
    "title_en": "Karpathy on Sutton's Podcast: 'The Bitter Lesson' and the New LLM Paradigm",
@@ -6251,7 +6251,7 @@
    "is_x_article": false
   },
   {
-   "id": 1971311526767476760,
+   "id": "1971311526767476760",
    "category": "行业动态与观点",
    "title": "Yudkowsky 谈投资泡沫的一般理论：痛苦不在浪费，而在债务与预期落空",
    "title_en": "Yudkowsky on the General Theory of Investment Bubbles: The Pain Is Debt and Broken Expectations, Not Waste",
@@ -6277,7 +6277,7 @@
    "content_original": "Hi, so, let's talk about the general theory of investment bubbles.\n\nYou may have heard that it's painful, when a bubble pops, because investments got wasted on non-productive endeavors.\n\nThis is physical nonsense.\n\nIf the waste were what caused the pain, everyone would be sad *while* the bubble was inflating, and a bunch of labor & materials were being poured down the drain, unavailable for real production and real consumption.  Once the bubble popped, and labor & materials *stopped* being wasted, you would expect the real economy to feel better and for consumption and happiness to go up.\n\nThe real waste -- the loss of actual goods & services that get poured down the drain of bad investment -- happens *before* the bubble pops.  That waste is in fact a bad thing for the economy!  But if that waste was the big bad phenomenon that produced the pain of bubbles, it would feel painful *while* the bubble was inflating; and after the bubble popped and the ongoing wastage ended, everyone would breathe a sigh of relief and increased real consumption.\n\nInstead, what we see is that while the bubble is inflating, a bunch of people feel great.  They're consuming lots of goods and services.  The economy as a whole seems to be doing fairly well!\n\nThen, the bubble pops!  Suddenly a lot of everyday people on the street, many of whom weren't even connected to that sector of industry, are doing more poorly.  They consume less.  Some of them get fired and stay unemployed for a while.  The economy feels sad.\n\nYou *cannot* account for this pain as a story of real goods and services that got wasted.  The timing is all wrong.  The waste was real!  The waste was bad!  And also, it is physical nonsense to imagine that the pain of the bubble popping is the pain of this waste.  People were apparently having lots of fun while the waste was ongoing.  That fun involved the consumption of real goods and real services, which were *not* being produced by the investment that wasn't yet productive and later turns out to be just malinvestment.\n\nSo what actually happens?  Why is it that there's more real goods and services to enjoy, while labor & material is being poured down a hole; and then, when the waste stops, everyone gets sadder instead of happier, and has less to consume and enjoy?\n\nWhat happens is:  Macroeconomic financial bullshit involving scary terms like \"aggregate demand\" and concepts like \"downward wage rigidity\".\n\nThe truth is stranger and harder to understand.  It doesn't have the appealing simplicity of seeing the waste of labor & material being poured down the drain; and feeling how times get worse after the bubble pops; and imagining that the pain of the popping bubble is the pain of the waste.\n\nHowever, the harder-to-understand ideas *do* have the advantage of not being obviously false as soon as you think about the timing of physical goods being produced and consumed.\n\nTrying to hugely oversimplify a lot of ideas down to something that is still valid, a key idea is this:\n\nJust like the original invention of money helped people trade who couldn't have traded with just barter, adding *more money* to an economy can sometimes animate *more real trades* than would otherwise have taken place.\n\nA lot of the time, the economy isn't doing as much trading as it could do.  The Great Depression of the 1930s was one of the clearer examples of this.  You have shoemakers sitting around, because nobody is buying shoes, which means the shoemaker isn't buying leather, so now the farms aren't selling leather, so they don't have the money to pay for feed for their cows, and the blacksmith isn't selling nails to the shoemaker and doesn't earn money they can use to buy shoes.\n\nThis *could* reflect a situation where all of the iron used for nails has been consumed by Zorkulon, the Eater of Metals, and therefore the blacksmith doesn't have any nails to sell.\n\nIt can *also* be caused by weird macroeconomic financial bullshit: banks fail, so loan-created money falls, so there isn't as much money in circulation; and then prices don't fall as fast as money is being destroyed, because of \"downward price stickiness\" (price-setters are reluctant to lower prices and wage-takers are hugely reluctant to accept pay cuts).  And then, there isn't enough money flowing to animate all the trades the economy *could* make.  Some of the advancement of civilization past the barter-stage has been undone.\n\n(The Great Recession wasn't as bad as the Great Depression, but it was basically the same species of animal.)\n\nIn principle, this happens because prices don't go down instantly, as they would among ideal cognitively-unbounded agents that could instantly and fairly renegotiate all contracts every day.  So when there's less flowing money, and prices don't go down, perforce there are fewer actual trades corresponding to that diminished amount of money-flow.  If people on an island are spending $1000/year all on 1000 loaves of bread that they price at $1 among themselves, and suddenly next year they start spending $500/year instead, there will only be 500 loaves of bread traded.  This sounds dumb and there's a level where for unbounded agents it *would* be dumb, but it is the best story we currently have about what actually went down during the Great Depression.\n\nSuppose your economy was previously running a bit under capacity.  It's not making as much stuff as it could make; people aren't trading as much as they could trade; some people are unemployed and their potential labor is wasted; the factories are not running at capacity even though more people would want those goods if they had the money to buy the goods.\n\nThen a bubble starts inflating.  Some companies take out loans and spend the loaned money, other hopeful investors spend down bank accounts on venture rounds; this makes there be more total money that is moving around and flowing inside the whole larger system, because a dollar is not destroyed when it is spent.  Labor & material is being poured down a hole and wasted, but the dollars just go on moving around.\n\nNow there's more money flowing through the general economy.  If the economy is already at capacity, more money-flow just causes inflation, with the increased spending merely competing to purchase the same amount of goods.\n\nBut if the economy wasn't already at capacity, more flowing money can mean that a bunch of people execute real trades with each other who weren't trading before.\n\nThe blacksmith expects to have his nails bought and to do well, in this booming economy; so he buys a new pair of shoes from the shoemaker; who turns around and buys leather from the farmer; who buys feed for their horses, and also a new plow and horseshoes from the blacksmith.\n\n(In principle, those townspeople could've done that at any time, even without a financial bubble inflating in the background.  But they would've needed to do it by barter, or by inventing their own town private currency.  Some towns did roll out local currencies during the Great Depression, and ended up correspondingly better off.  Other towns didn't roll their own currencies, because they were bounded agents rather than ideal agents and they didn't try everything a perfectly rational agent would try.  And in the complicated modern world, it is harder to locally form a closed productive cycle.)\n\nYou cannot magically materialize more goods & services just by printing more money, without limit.  But if your economy is collectively trading and producing less than it could -- then, there being more money flowing globally, due to loans or optimistc spending in one local sector, can accomplish more of the same good that was done by inventing money originally.  The increased money-flow can animate more trades; it can cause more real production.  More people can be hired whose labor was standing idle before.  More flowing money can remedy a state of trading too little -- up to the point where that mistake is fixed; after which, no amount of creating or spending more mere symbolic money, will produce any more real goods than that.\n\nThe part of a bubble where a bunch of real labor & material gets shoveled into a giant waste-pit, is usually the smaller phenomenon!  Usually there isn't *that* much physical stuff moving around, in the bubble sector, compared to the entire rest of the whole economy.\n\nInstead, the effect of the physical bubble-waste is vastly dominated by the effect of more money being borrowed, and more money being spent, that then goes flowing around in loops through a larger economy, that was previously running under-capacity.\n\nThat's how people end up cheerful, and the real economy produces and consumes more, *while* a bunch of labor & material gets shoveled into nowhere within the bubble sector.\n\nAnd then the bubble pops -- and the economic joy of there being *less* labor and material shoveled into a giant pit, is dominated by the economic pain of money moving around less quickly through the larger economy, resulting in fewer trades being made generally.\n\nThis is a kind of disaster that a central bank can prevent, if it is smart, by acting to keep money-flow increasing on a quietly regular track where it can undramatically animate more and more trades.  Without either running so hot that there's no more production or trading to be done, and the extra money-flow just turns into more inflation; nor, letting a bursting bubble in one local sector turn into a big off-trend drop in the flow of money through the larger economy.\n\n(There is, probably, some clever way to prevent this sort of scenario without having a central bank run by the central goverment.  But that is a separate issue from how, given that we do have a central bank, there is a straightforward way to run the currency system in a way where you don't need to worry much about financial bubbles popping.)\n\nMore generally, local bubbles and ripples aside, what a central bank *should* do is adjust the money supply in a way that keeps the total flow of money growing on a steady trend.  If the flow is supposed to go up by 6% per year, and last year it only went up 5%, next year you target 7%.  If last year it went up 8%, next year you target 4%.  If a central bank is wise, it is predictable to everyone how much money will be spent in total five years later, and no local ripples will affect that prediction.\n\nThe metric you use to measure \"How much nominal money is flowing through the economy?\" is \"Nominal Gross Domestic Product\" or its easier-to-measure converse \"Nominal Gross Domestic Income\".  Do not get fooled by this into thinking that the Fed is supposed to be regularizing anything to do with the consumption of *real*, non-nominal, goods & services!  It is the actual *nominal* flow, the numbers of sheer face-value non-inflation-adjusted dollars flowing, that a wise central bank would keep on a predictable trend; so that there isn't too much nominal money chasing the same amount of production (which causes mere inflation), nor too little nominal money to animate all the trades with downward-sticky prices (which causes loss of real production).\n\nThis rule, known as \"nominal GDP level targeting\" or NGDPLT, is a simpler and more straightforward rule than the Fed actually follows.  So far as I know, this is for mere civilizational-inadequacy sorts of reasons.  Many places in civilization, and especially governments, have various forms of wacky dysfunction; you probably agree with me on this general point, regardless of your specific politics about *what* is being done embarrassingly wrongly.  The part where central banks make their lives way more complicated than the NGDPLT rule, is so far as I know a mere dysfunction of central banks; the same way that even dumber banks will print a quadrillion localbucks and then act all shocked when \"corporate greed\" causes prices to go up.\n\nBut the Fed does try for something *like* regularizing money flow.  They do it by looking at interest rates and inflation and employment, and trying to juggle the vibes of all of them simultaneously; and when they miss their target in one year, they adjust next year's target instead of keeping it the same, so the future course is not predictable.  But the Fed sometimes will, if a lot of money and loans start vaporizing, try to create more money-flow.  They just often don't create *enough* money-flow to prevent a drop.  Which is why a financial bubble popping can still be painful, and cause a Great Recession.\n\nIn principle, though, if you are running your central bank *correctly*, what happens when a bubble pops is that life gets immediately better because labor and material are no longer being wasted, and all of the financial ripples are canceled out by the central bank following a general policy of keeping money flow on a fixed predictable growth-track every year after year.\n\nAnd how could it be otherwise, if you were otherwise doing everything right?  The act of pouring labor and material into a giant pit, this year, should not be able to directly and materially make your life better, this year.  Conversely, stopping the waste should not directly and materially make your life worse, next year.  If this nonsensical phenomenon is actually observed in real life, your financial system must be doing something weird and wrong... which, indeed, a lot of central banks *are* doing wrong, fairly routinely.\n\nThe ability of a financial bubble to make people's lives temporarily better, is not because you can eat labor & material being thrown into a pit.  It is because the central bank was undershooting how much employment and trade could be happening before then, and more real trade and consumption happened after more money started flowing.\n\nThe ability of a popping bubble to make people's lives worse, even though fewer real resources are then being wasted inside one sector, is because it cuts back how much money is flowing in the larger economy; and then, less real trade and less real production take place.\n\nBut if the central bank is keeping the flow of money on a predictable level growth track, the bubble-pop pain just shouldn't happen.  Eg Australia did this correctly during the Great Recession and was basically unaffected by it.  So far as I know, it's just a case of civilizational underperformance, that many central banks don't cancel out all the financial ripples that they ought to cancel.  It would happen automatically and without drama, if they simply declared and kept a nominal GDP level target.\n\nThere is a sophomoric sort of sense in which the pain of a bubble popping could be said to be produced by the waste: *if* counterfactually the investment had actually paid off, maybe money would've kept flowing, and the pain wouldn't have happened.  But the new financial pain of recognizing a wasted investment in asset prices, or becoming pessimistic and spending less, is not produced by a new physical waste of money and labor.  The real economic sadness that happes after the waste gets *recognized*, is downstream of reduced money flow, that results from the financial sector merely recognizing the existence of waste that already happened.  It is not produced by the physical waste itself.\n\nThe pain of a bubble popping cannot be the pain of the physical waste, because the physical waste happens during the bubble, not after.  The pain of a bubble popping is financial destruction, not physical destruction.  And that purely financial phenomenon is one that a smart central bank can cancel out.\n\nI repeat yet again:  If the pain of a bubble were the pain of wasted labor & material inside the bubbling sector, the pain would happen while the bubble was inflating, and stop once the bubble popped.\n\nWhat actually happens after the bubble pops, is the financial pain of an unsmart central bank permitting a larger flow of money to falter -- after local investors recognize local waste that already happened, and locally cut back further spending -- and a central bank unwisely not regularizing NDGI, allows this factor to affect larger-economy total spending -- and less money flows, and fewer potential trades get actualized, and factories run fewer hours *outside* of the bubble sector, and people end up unemployed and with their potential labor wasted.\n\nIs the current Fed in the USA, smart enough to cancel out most of a bubble-pop, actually in real life?  Now that is a whole different category of question, and not one that I can answer merely by understanding the physics of trade.\n\nBut any wise government that is worried about \"risking\" \"popping a bubble\" ought to know:  So long as you can order or persuade the central bank to react accordingly; or better yet, to just adopt a predictable long-term level target for flowing money; you can pop all the bubbles you want, without much effect on Main Street."
   },
   {
-   "id": 1934813097455415716,
+   "id": "1934813097455415716",
    "category": "AI 工具、Agent 与工作流",
    "title": "MCP is all you need",
    "title_en": "MCP is all you need",
@@ -6486,7 +6486,7 @@
    "is_x_article": false
   },
   {
-   "id": 1869783741566202074,
+   "id": "1869783741566202074",
    "category": "行业动态与观点",
    "title": "从 NeurIPS 时间检验奖回望缩放：相信数据，坚持自己的信念",
    "title_en": "Looking Back at Scaling from the NeurIPS Test of Time Awards: Trust Your Data and Convictions",
@@ -6512,7 +6512,7 @@
    "is_x_article": false
   },
   {
-   "id": 1868742755402621103,
+   "id": "1868742755402621103",
    "category": "AI 工具、Agent 与工作流",
    "title": "你并不理解 AI Agent",
    "title_en": "You don't understand AI agents",
@@ -6538,7 +6538,7 @@
    "is_x_article": true
   },
   {
-   "id": 1867269937397670082,
+   "id": "1867269937397670082",
    "category": "AI 模型与产品",
    "title": "AI 产品管理：用具体例子定义产品，先用提示词验证可行性",
    "title_en": "AI Product Management: Specify with Examples and Test Feasibility by Prompting",
@@ -6588,7 +6588,7 @@
    "content_original": "Of ~200 books I've read, the few that stayed with me over time and I find myself often thinking back to or referring to, in ~random order:\n\nAll short stories by Ted Chiang, especially Exhalation, Division By Zero, Understand, The Story of Your Life, Liking What You See, The Lifecycle of Software Objects, What's Expected of us, just excellent themes ideas and reading all around.\n\nThe Selfish Gene (nonfiction) - a classic for understanding evolution and natural selection, especially the realization that the gene is closer to the real unit of selection more than an individual, explaining altruism and colonies and a lot more.\n\nThe Lord of the Rings (fantasy) - I return to LoTR all the time for comfort. I don't think anyone else has created a high fantasy Universe this complex, with so much mythology, symbolism, new languages, mysterious system of magic, ancient and powerful beings and artifacts, beautiful writing and dialog, themes of courage, friendship and heroism, the list goes on and on... You're thrown into a world with characters and references to so many things that are part of this ancient world and never really introduced. There's always more to find on each reading.\n\nThe Martian (~scifi) - top tier science porn, competence porn, fast paced and fun.\n\nThe Vital Question (nonfiction) - First time I intuitively grokked the bridge from geology to biology, the origin of life, and likelihood of life in the Universe at large at various stages of complexity and development. Also all other Nick Lane books.\n\nHow To Live by Derek Sivers (nonfiction) - 27 conflicting answers to how to live life. Emphasizing the diversity of consistent and possible answers to the meaning and goals of life.\n\n1984 (nonfiction) - Classic. Newspeak, Ministry of Truth, Doublethink, Thoughtcrime, Facecrime, Unperson, the list just keeps on going. Chilling world-building and the realization that weaker equivalents of everything exist.\n\nIn Defense of Food by Pollan (nonfiction/food) - Eat food. Not too much. Mostly plants. The book that first taught me to avoid the entire center of every grocery store and only shop on the outer ring. The realization that the food industry is out of control and the things they do with your food, what they put into it, what they are allowed to do, and how they are allowed to market it to you is quite a lot worse than I thought.\n\nThe Accidental Superpower by Zeihan (nonfiction/geopolitcs) - I've found Zeihan to be a bit of a mixed bag over time but I still remember his books (esp this one) to be elucidating on geopolitics.\n\nCountdown to Zero Day (nonfiction/cyberwarfare) - Goes into detail on Stuxnet, imo very important and highly elucidating reading on cybersecurity, the future of warfare, and AGI.\n\nA Fire Upon the Deep (scifi) - Chapter one only, incredible portrayal of what superintelligence will be like that has stayed with me since.\n\nGuns Germs and Steel (nonfiction/history) - I'd probably recommend a summary of this book more than the book itself. I remember it being very dry, but it was very interesting because it is a comprehensive analysis of the resources grid (food, animals, freshwater, climate, ...) in our real-world game of Civilization, and the implications there of.\n\nFlowers of Algernon (scifi) - Just a totally crushing masterpiece on intelligence.\n\nAtlas Shrugged (scifi) - No one finishes this I think but the first few chapters and its worldbuilding are enough and, once seen in an exaggerated form in fiction, elements of it cannot be fully unseen in reality.\n\nAn Immense World (nonfiction/bio, by Yong, among others of his) - Nice book on so many different sensors used by various animals, you repeatedly realize human senses are super inadequate and that we only measure such a tiny sliver of reality.\n\nThe Master Switch (nonfiction/tech history, by Wu) - history of information technologies telegraph, telephony, radio, television, film, cable television, internet and the pattern of \"The Cycle\", where each medium starts decentralized, open and idealistic and then progresses towards centralization, control and oligopoly, for the very similar reasons, by very similar means, and usually at the expense of diversity, innovation and technological progress. Quite a few connections to draw on for LLMs, which are after all an information technology too.\n\n(I take recommendations for more that are likely to make this list!)"
   },
   {
-   "id": 1859625355541348798,
+   "id": "1859625355541348798",
    "category": "AI 工具、Agent 与工作流",
    "title": "开始有人专门为大语言模型写作了",
    "title_en": "People Are Starting to Write Specifically for LLMs",
@@ -6614,7 +6614,7 @@
    "is_x_article": false
   },
   {
-   "id": 1857117382378164267,
+   "id": "1857117382378164267",
    "category": "AI 工具、Agent 与工作流",
    "title": "大语言模型正从回答问题，转向适配 Agent 工作流",
    "title_en": "LLMs Are Shifting from Answering Questions to Fitting Agentic Workflows",
@@ -6640,7 +6640,7 @@
    "is_x_article": false
   },
   {
-   "id": 1850912176896463328,
+   "id": "1850912176896463328",
    "category": "独立开发与一人公司",
    "title": "吴恩达：快速行动且负责任，用快反馈跑赢迭代",
    "title_en": "Andrew Ng: Move Fast and Be Responsible With Fast User Feedback",
@@ -6689,7 +6689,7 @@
    "is_x_article": true
   },
   {
-   "id": 1829190549842321758,
+   "id": "1829190549842321758",
    "category": "AI 模型与产品",
    "title": "吴恩达：Token价格快速下跌，应用应为未来而设计",
    "title_en": "Andrew Ng: Token Prices Are Falling Fast—Design for Where Technology Is Going",
@@ -6715,7 +6715,7 @@
    "is_x_article": false
   },
   {
-   "id": 1820863062993490137,
+   "id": "1820863062993490137",
    "category": "独立开发与一人公司",
    "title": "吴恩达：如何找到有前景的AI应用想法",
    "title_en": "Andrew Ng: How to Identify Promising AI Application Ideas",
@@ -6741,7 +6741,7 @@
    "is_x_article": false
   },
   {
-   "id": 1818320842654371918,
+   "id": "1818320842654371918",
    "category": "独立开发与一人公司",
    "title": "吴恩达：先有具体想法，创业才能跑得更快",
    "title_en": "Andrew Ng: Start With a Concrete Idea to Move Faster",
@@ -6767,7 +6767,7 @@
    "is_x_article": false
   },
   {
-   "id": 1811425437048070328,
+   "id": "1811425437048070328",
    "category": "行业动态与观点",
    "title": "吴恩达：加州SB 1047法案为何对开源如此有害",
    "title_en": "Andrew Ng: Why California's SB 1047 Is So Harmful to Open Source",
@@ -6793,7 +6793,7 @@
    "is_x_article": false
   },
   {
-   "id": 1810338684270768464,
+   "id": "1810338684270768464",
    "category": "行业动态与观点",
    "title": "吴恩达：把学习者放在第一位，拒绝低质量内容",
    "title_en": "Andrew Ng: Put Learners First and Refuse Low-Quality Content",
@@ -6819,7 +6819,7 @@
    "is_x_article": false
   },
   {
-   "id": 1803835964604977663,
+   "id": "1803835964604977663",
    "category": "AI 工具、Agent 与工作流",
    "title": "编码智能体正在变得真正有用：从 OpenDevin 到 SWE-agent",
    "title_en": "Coding Agents Are Becoming Genuinely Useful: From OpenDevin to SWE-agent",
@@ -6845,7 +6845,7 @@
    "is_x_article": false
   },
   {
-   "id": 1798753608974139779,
+   "id": "1798753608974139779",
    "category": "行业动态与观点",
    "title": "保护创新与开源：为什么 SB-1047 会扼杀 AI 模型开发者",
    "title_en": "Protecting Innovation and Open Source: Why SB-1047 Would Stifle AI Model Builders",
@@ -6871,7 +6871,7 @@
    "is_x_article": false
   },
   {
-   "id": 1796206876805489105,
+   "id": "1796206876805489105",
    "category": "AI 工具、Agent 与工作流",
    "title": "评估是生成式 AI 更快进步的瓶颈，尤其是自由文本应用",
    "title_en": "Evaluations Are a Barrier to Faster Progress in Generative AI, Especially for Free-Form Text",
@@ -6897,7 +6897,7 @@
    "is_x_article": false
   },
   {
-   "id": 1781028605709234613,
+   "id": "1781028605709234613",
    "category": "AI 模型与产品",
    "title": "Karpathy 点评 Llama 3：15T token 长训练小模型是极受欢迎的新路子",
    "title_en": "Karpathy on Llama 3: Long-Training Small Models on 15T Tokens Is Extremely Welcome",
@@ -6923,7 +6923,7 @@
    "is_x_article": false
   },
   {
-   "id": 1780991671855161506,
+   "id": "1780991671855161506",
    "category": "AI 工具、Agent 与工作流",
    "title": "多智能体协作：把复杂任务拆给不同角色的智能体",
    "title_en": "Multi-Agent Collaboration: Splitting Complex Tasks Among Agents in Different Roles",
@@ -6949,7 +6949,7 @@
    "is_x_article": false
   },
   {
-   "id": 1779606380665803144,
+   "id": "1779606380665803144",
    "category": "AI 工具、Agent 与工作流",
    "title": "规划：让智能体自主决定完成复杂任务所需的步骤序列",
    "title_en": "Planning: Letting an Agent Autonomously Decide the Sequence of Steps for a Larger Task",
@@ -6975,7 +6975,7 @@
    "is_x_article": false
   },
   {
-   "id": 1778153659106533806,
+   "id": "1778153659106533806",
    "category": "AI 模型与产品",
    "title": "用大白话解释 llm.c：1000 行 C 代码训练 GPT-2",
    "title_en": "Explaining llm.c in Layman Terms: Training GPT-2 in ~1,000 Lines of C",
@@ -7001,7 +7001,7 @@
    "is_x_article": false
   },
   {
-   "id": 1775951610059141147,
+   "id": "1775951610059141147",
    "category": "AI 工具、Agent 与工作流",
    "title": "工具使用：让大语言模型调用函数去获取信息、采取行动和处理数据",
    "title_en": "Tool Use: Giving LLMs Functions to Gather Information, Take Action, and Manipulate Data",
@@ -7027,7 +7027,7 @@
    "is_x_article": false
   },
   {
-   "id": 1775376278843191296,
+   "id": "1775376278843191296",
    "category": "AI 模型与产品",
    "title": "可视化讲清 Transformer：词嵌入、自注意力与 GPT 内部结构（文字版）",
    "title_en": "Transformer Explained Visually: Embeddings, Self-Attention, and How GPT Works Inside (Text Version)",
@@ -7052,7 +7052,7 @@
    "is_x_article": false
   },
   {
-   "id": 1773194599756173716,
+   "id": "1773194599756173716",
    "category": "行业动态与观点",
    "title": "Stephanie Zhan 访谈 Karpathy：LLM OS、创业竞争与从马斯克身上学到的管理",
    "title_en": "Stephanie Zhan Interviews Karpathy: LLM OS, Startup Competition, and Lessons from Musk",
@@ -7077,7 +7077,7 @@
    "is_x_article": false
   },
   {
-   "id": 1768510684206342543,
+   "id": "1768510684206342543",
    "category": "AI 工具、Agent 与工作流",
    "title": "像字节 Coze 这样的工具本质上是「AI-first aPaaS」",
    "title_en": "Tools Like ByteDance’s Coze Are Essentially AI-First aPaaS",
@@ -7148,7 +7148,7 @@
    "is_x_article": false
   },
   {
-   "id": 1763414381042581869,
+   "id": "1763414381042581869",
    "category": "Vibe Coding 与视觉设计",
    "title": "设计师需要为人工智能时代打造的 3 项能力",
    "title_en": "The 3 Capabilities Every Designer Needs for the AI Era",
@@ -7173,7 +7173,7 @@
    "is_x_article": true
   },
   {
-   "id": 1760538119416254532,
+   "id": "1760538119416254532",
    "category": "AI 视频与内容创作",
    "title": "Sora 如何改变我们的生活：技术、产品、价值与八卦全问答",
    "title_en": "How Sora Will Change Our Lives: A Full Q&A on Technology, Product, Value, and Gossip",
@@ -7198,7 +7198,7 @@
    "is_x_article": false
   },
   {
-   "id": 1758822875707154838,
+   "id": "1758822875707154838",
    "category": "AI 视频与内容创作",
    "title": "DiT 论文作者解读 Sora：简洁性与可扩展性如何撑起视频生成怪物",
    "title_en": "The DiT Author on Sora: How Simplicity and Scalability Power the Video Model",
@@ -7223,7 +7223,7 @@
    "is_x_article": false
   },
   {
-   "id": 1758726880381862000,
+   "id": "1758726880381862000",
    "category": "AI 视频与内容创作",
    "title": "Sora 和 Runway 在架构上有什么区别？Diffusion Transformer 与 Patch 详解",
    "title_en": "How Sora Differs from Runway: Diffusion Transformers and Spacetime Patches Explained",
@@ -7271,7 +7271,7 @@
    "is_x_article": false
   },
   {
-   "id": 1737879965520261359,
+   "id": "1737879965520261359",
    "category": "行业动态与观点",
    "title": "内存碎片化与 OOM 排查：从 ptmalloc 换到 jemalloc",
    "title_en": "Memory Fragmentation and OOM: Switching from ptmalloc to jemalloc",
@@ -7319,7 +7319,7 @@
    "is_x_article": false
   },
   {
-   "id": 1728959646138880026,
+   "id": "1728959646138880026",
    "category": "AI 模型与产品",
    "title": "Karpathy 大语言模型入门讲座：模型只是两个文件（双语字幕第一部分）",
    "title_en": "Karpathy's Intro to Large Language Models: A Model Is Just Two Files (Bilingual Transcript, Part 1)",
@@ -7367,7 +7367,7 @@
    "is_x_article": false
   },
   {
-   "id": 1662603594799935489,
+   "id": "1662603594799935489",
    "category": "AI 模型与产品",
    "title": "微软 2023 Build 演讲 State of GPT：如何训练和应用 GPT（中英文字幕整理）",
    "title_en": "State of GPT at Microsoft Build 2023: How GPT Is Trained and How to Use It Well",

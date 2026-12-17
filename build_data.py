@@ -59,15 +59,22 @@ def main():
     index_articles = []
     valid_files = set()
     written = 0
+    articles_normalized = False
 
     for a in d['articles']:
         aid = str(a.get('id', '')).strip()
         assert re.fullmatch(r'[A-Za-z0-9_-]+', aid), f'非法的文章 ID / Invalid article ID: {aid!r}'
+        # 强制将 id 统一为字符串，避免 19 位推文 ID 在前端 JS JSON.parse 时丢失精度
+        # Normalize id to string to prevent IEEE-754 precision loss on 19-digit tweet IDs in JS
+        if a.get('id') != aid:
+            a['id'] = aid
+            articles_normalized = True
         content_zh = a.get('content_zh') or ''
         content_orig = a.get('content_original') or ''
 
         # 构建单篇索引元数据（不含正文）/ Build per-article index metadata (without body text)
         item = {k: v for k, v in a.items() if k not in ('content_zh', 'content_original')}
+        item['id'] = aid
         item['chars_zh'] = len(re.sub(r'\s+', '', content_zh))
         item['reading_minutes'] = calc_reading_minutes(content_zh)
         item['has_original'] = bool(str(content_orig).strip())
@@ -75,7 +82,7 @@ def main():
 
         # 构建单篇正文 JSON / Build per-article body JSON
         body_obj = {
-            'id': a.get('id'),
+            'id': aid,
             'content_zh': content_zh,
             'content_original': content_orig,
             'full_text_available': a.get('full_text_available', True),
@@ -85,6 +92,11 @@ def main():
         body_text = json.dumps(body_obj, ensure_ascii=False, separators=(',', ':'))
         if write_if_changed(os.path.join(articles_dir, fname), body_text):
             written += 1
+
+    # 若原始 articles.json 中存在非字符串 id，同步写回规范化结果（保留原缩进格式）
+    # Write back normalized data/articles.json if any non-string id was fixed (preserve indentation)
+    if articles_normalized:
+        write_if_changed(dst, json.dumps(d, ensure_ascii=False, indent=1))
 
     # 清理已移除文章对应的旧正文文件 / Remove stale body JSON files for deleted articles
     removed = 0

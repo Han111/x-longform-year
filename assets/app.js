@@ -966,7 +966,13 @@
     fetch('data/index.json')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
-        return res.json();
+        return res.text();
+      })
+      .then(function (raw) {
+        // 兜底保护：将未加引号的 15 位以上数字 id 转为字符串，避免 JS 浮点精度丢失
+        // Safeguard: quote bare 15+ digit numeric id fields before JSON.parse to prevent precision loss
+        var safeJson = raw.replace(/([{,]\s*"id"\s*:\s*)(\d{15,})(?=\s*[,}])/g, '$1"$2"');
+        return JSON.parse(safeJson);
       })
       .then(function (data) {
         initData(data);
