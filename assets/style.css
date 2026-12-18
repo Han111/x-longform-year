@@ -1,4 +1,38 @@
 /* ===== X 长文精选 · 样式 ===== */
+/* 西文衬线字体切片：仅覆盖基础拉丁字母与数字，保留中文标点（“”‘’——……·）走中文字体，修复华文宋体自带西文偏小上浮问题 */
+/* Latin serif subset: covers ASCII letters/digits only so CJK punctuation stays in CJK serif, fixing floating Latin in Songti SC */
+@font-face {
+  font-family: "XlfLatinSerif";
+  src: local("Charter Roman"), local("Charter-Roman"), local("PT Serif"), local("PTSerif-Regular"), local("Cambria"), local("Times New Roman");
+  font-weight: 400;
+  font-style: normal;
+  size-adjust: 103%;
+  unicode-range: U+0020-007E, U+00C0-00FF;
+}
+@font-face {
+  font-family: "XlfLatinSerif";
+  src: local("Charter Italic"), local("Charter-Italic"), local("PT Serif Italic"), local("PTSerif-Italic"), local("Cambria Italic"), local("Times New Roman Italic");
+  font-weight: 400;
+  font-style: italic;
+  size-adjust: 103%;
+  unicode-range: U+0020-007E, U+00C0-00FF;
+}
+@font-face {
+  font-family: "XlfLatinSerif";
+  src: local("Charter Bold"), local("Charter-Bold"), local("PT Serif Bold"), local("PTSerif-Bold"), local("Cambria Bold"), local("Times New Roman Bold");
+  font-weight: 600 700;
+  font-style: normal;
+  size-adjust: 103%;
+  unicode-range: U+0020-007E, U+00C0-00FF;
+}
+@font-face {
+  font-family: "XlfLatinSerif";
+  src: local("Charter BT Bold Italic"), local("Charter-BoldItalic"), local("PT Serif Bold Italic"), local("PTSerif-BoldItalic"), local("Cambria Bold Italic"), local("Times New Roman Bold Italic");
+  font-weight: 600 700;
+  font-style: italic;
+  size-adjust: 103%;
+  unicode-range: U+0020-007E, U+00C0-00FF;
+}
 :root {
   --bg: #f6f3ec;
   --bg-soft: #efebe1;
@@ -18,7 +52,7 @@
   --shadow: 0 1px 2px rgba(60, 45, 25, .05), 0 6px 20px rgba(60, 45, 25, .05);
   --shadow-hover: 0 2px 4px rgba(60, 45, 25, .06), 0 14px 34px rgba(60, 45, 25, .10);
   --topbar-bg: rgba(246, 243, 236, .86);
-  --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", "Noto Serif SC", serif;
+  --serif: "Noto Serif CJK SC", "Source Han Serif SC", "XlfLatinSerif", "Songti SC", "STSong", "SimSun", "Noto Serif SC", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans Mono CJK SC", monospace;
   --topbar-h: 60px;
@@ -100,9 +134,9 @@ button { font: inherit; color: inherit; }
 .brand-text { display: flex; flex-direction: column; justify-content: center; min-height: 34px; line-height: 1.2; }
 .brand-title { display: inline-flex; align-items: center; font-family: var(--serif); font-weight: 700; font-size: 17px; line-height: 1; letter-spacing: .02em; transform: translateY(-0.06em); }
 .brand-sub { font-size: 11.5px; color: var(--text-3); letter-spacing: .12em; margin-top: 3px; }
-/* 中英文标题混排光学垂直居中（补偿宋体 X 与汉字基线差）/ Optical vertical centering for mixed 'X' + CJK serif title */
+/* 中英文标题混排光学垂直居中（适配西文衬线 X 与中文宋体字框）/ Optical vertical centering for mixed 'X' + CJK serif title */
 .title-lockup { display: inline-flex; align-items: center; gap: .2em; line-height: 1; }
-.title-x { display: inline-block; font-size: 1.08em; line-height: 1; transform: translateY(0.06em); }
+.title-x { display: inline-block; font-size: 1.06em; line-height: 1; transform: translateY(0.015em); }
 
 .topbar-search { position: relative; flex: 1; max-width: 520px; margin-left: auto; }
 .topbar-search input, .mobile-search input {
